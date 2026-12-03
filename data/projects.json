@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:58:12.706Z",
+  "generated": "2026-12-03T05:10:09.321Z",
   "count": 21,
   "projects": [
     {
@@ -16,9 +16,9 @@
       "status": "prod",
       "started": "2026-08-15T15:04:01Z",
       "ended": "",
-      "updated": "2026-12-01T23:17:06Z",
+      "updated": "2026-12-02T21:06:09Z",
       "featured": false,
-      "version": "v2.2.0",
+      "version": "v2.2.1",
       "prerelease": false,
       "image": "https://cdn.modrinth.com/data/khlinTrc/48634cdcb9d1f1c196f1335a6d3b798379a54085.png",
       "links": {
@@ -27,8 +27,8 @@
       },
       "stars": 2,
       "contribution": {
-        "commits": 319,
-        "total": 323,
+        "commits": 323,
+        "total": 327,
         "rank": 1,
         "contributors": 3
       },
@@ -117,7 +117,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 4959,
+        "downloads": 4999,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -362,7 +362,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 11778,
+        "downloads": 11800,
         "followers": 22,
         "license": "MIT"
       },
@@ -484,7 +484,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-01",
+        "lastSeenUp": "2026-12-03",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -1159,7 +1159,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-01",
+        "lastSeenUp": "2026-12-03",
         "urls": {
           "https://antredesloutres.fr": true
         }
