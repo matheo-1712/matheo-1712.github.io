@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:50:07.759Z",
+  "generated": "2026-12-09T19:03:43.330Z",
   "count": 21,
   "projects": [
     {
@@ -16,7 +16,7 @@
       "status": "prod",
       "started": "2026-08-15T15:04:01Z",
       "ended": "",
-      "updated": "2026-12-02T21:06:09Z",
+      "updated": "2026-12-09T03:40:07Z",
       "featured": false,
       "version": "v2.2.1",
       "prerelease": false,
@@ -117,10 +117,82 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 5434,
+        "downloads": 5527,
         "followers": 19,
         "license": "CC0-1.0"
       },
+      "org": null,
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "key": "matheo-1712/m.a.t.h.e.o",
+      "slug": "m-a-t-h-e-o",
+      "title": "M.A.T.H.E.O",
+      "summary": "Mon Assistant Technique Hautement Évolutif et Organisé",
+      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```\n\n## Modifier les messages\n\nAucun texte envoyé sur Telegram n'est écrit dans le code: chaque crate a son fichier `messages.toml`.\n\n| Fichier | Messages |\n|---|---|\n| `crates/matheo/messages.toml` | Message de démarrage |\n| `crates/matheo-telegram/messages.toml` | Réponses à /start, /ping, /id |\n| `crates/matheo-api/messages.toml` | Notifications reçues via `POST /notify` |\n| `crates/matheo-scheduler/messages.toml` | Bonjour de 8h, erreur du bilan Modrinth |\n| `crates/matheo-github/messages.toml` | Nouvelles issues GitHub |\n| `crates/matheo-modrinth/messages.toml` | Bilan Modrinth quotidien (y compris noms des jours et des mois) |\n\nLes `{mots}` entre accolades sont remplacés au moment de l'envoi; chaque fichier explique lesquels sont disponibles.\nLes fichiers sont inclus dans le programme à la compilation: après une modification, lance `cargo test` pour vérifier, puis recompile (`docker compose up -d --build` sur le VPS). Si un fichier est mal écrit, le bot refuse de démarrer et indique lequel.\n\nSeul le texte de `/help` reste dans le code: il est généré à partir des commentaires `///` de `crates/matheo-telegram/src/commands.rs`.\n\n## Déployer sur un VPS avec Docker\n\nSur le VPS (Docker et le plugin Compose installés):\n\n```bash\ngit clone https://github.com/matheo-1712/M.A.T.H.E.O.git\ncd M.A.T.H.E.O\ncp.env.example.env\nnano.env # remplis le token Telegram, le chat_id, API_KEY, GITHUB_USERNAME…\ndocker compose up -d --build # compile puis lance le bot en arrière-plan\n```\n\n Arrête le bot sur ton PC avant: un même bot Telegram ne peut pas être lancé deux fois en même temps.\n\n| Action | Commande |\n|---|---|\n| Voir les logs | `docker compose logs -f` |\n| Mettre à jour | `git pull && docker compose up -d --build` |\n| Redémarrer | `docker compose restart` |\n| Arrêter | `docker compose down` |\n\n- L'API écoute sur `127.0.0.1:3000`: seulement joignable depuis le VPS. Pour l'exposer, passe par un reverse proxy (Nginx, Caddy) ou change le port dans `docker-compose.yml`.\n- Les issues GitHub déjà vues sont gardées dans le volume `matheo-data`: elles survivent aux mises à jour. `docker compose down -v` les efface.",
+      "type": "",
+      "stack": [
+        "Rust"
+      ],
+      "status": "prod",
+      "started": "2026-10-07T20:45:15Z",
+      "ended": "",
+      "updated": "2026-12-09T03:16:40Z",
+      "featured": false,
+      "version": "v1.2.0",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/matheo-1712/M.A.T.H.E.O"
+      },
+      "stars": 1,
+      "contribution": {
+        "commits": 42,
+        "total": 42,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": null,
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "key": "matheo-1712/oapi",
+      "slug": "oapi",
+      "title": "OAPI",
+      "summary": "OAPI is a high-performance, asynchronous orchestration API built with Rust. It serves as the backbone logic for the Antre des Loutres community, handling complex image generation, real-time infrastructure monitoring, and external API integration.",
+      "body": "[-orange.svg)](https://www.rust-lang.org)\n\nOAPI is the asynchronous Rust API (Axum + Tokio) behind the *Antre des Loutres* community.\nIt generates Discord and Minecraft profile cards, monitors the community infrastructure,\nhandles Discord authentication and exposes community data stored in PocketBase.\n\n## Features\n\n| Area | Description |\n|:--- |:--- |\n| **Profile cards** | PNG summary cards for Discord and Minecraft profiles (messages, voice time, playtime, distance, blocks). Generation is skipped when the SHA-256 hash of the profile state is unchanged. |\n| **Monitoring** | Parallel health checks of HTTP(S) services and Minecraft servers (Server List Ping), with a web dashboard. |\n| **Authentication** | Discord OAuth2 login, stateless JWT session cookie, roles (`Admin`, `LoutreInvesti`, …), service API key for trusted servers and read-only `rom_` tokens for games. |\n| **Friends** | Friendship system between Discord accounts. |\n| **Badges** | Automatic badge attribution from Discord and Minecraft statistics, rules defined in `badges.yaml`. |\n| **Discord activity** | JSON endpoints for Discord activity statistics, with request limits. |\n| **Investor statistics** | PocketBase record counts, restricted to `LoutreInvesti` and `Admin` accounts. Returns `503` rather than partial data when the database fails. |\n| **Daily tasks** | Background scheduler: account purge, badge refresh, then Minecraft head and skin refresh from Mojang. |\n| **API documentation** | OpenAPI 3 specification generated with `utoipa`, served through Swagger UI. |\n\n## Architecture\n\nOAPI uses a layered architecture. Each layer only depends on the layers below it.\n\n| Layer | Directory | Responsibility |\n|:--- |:--- |:--- |\n| Routes | `src/routes/` | Router assembly and middleware (authentication, CORS, rate limiting). |\n| Handlers | `src/handlers/` | HTTP entry points: parameter extraction, status codes. |\n| Actions | `src/actions/` | Use-case orchestration and external data fetching. |\n| Services | `src/services/` | Business logic: image rendering, badges, scheduler, Mojang skins. |\n| Models | `src/models/` | Typed DTOs and OpenAPI schemas. |\n| Utils | `src/utils/` | PocketBase client, formatters, paths and constants. |\n\nStatic web pages are in `public/`, front-end tests in `tests/`, deployment files in `deploy/`.\nSee [docs/architecture.md](docs/architecture.md) for details.\n\n**External dependencies:** PocketBase (data storage), the Discord API (OAuth2, profiles) and the\nMojang API (Minecraft skins).\n\n## Prerequisites\n\n- [Rust](https://www.rust-lang.org/tools/install) stable, 1.85 or later (edition 2024)\n- [Node.js](https://nodejs.org) 18 or later, to run the front-end tests\n- A reachable PocketBase instance and its administrator credentials\n- A Discord application (client ID, client secret, redirect URL)\n- Docker and Docker Compose, for production deployment only\n\n### Environment variables\n\nDefined in `.env`, see [.env.example](.env.example). Never commit `.env`.\n\n| Variable | Required | Description |\n|:--- |:---: |:--- |\n| `OAPI_ENV` | Yes | `development` or `production`. |\n| `PB_URL` | Yes | PocketBase URL. |\n| `PB_EMAIL` | Yes | PocketBase administrator email. |\n| `PB_PASSWORD` | Yes | PocketBase administrator password. |\n| `DISCORD_CLIENT_ID` | Yes | Discord application client ID. |\n| `DISCORD_CLIENT_SECRET` | Yes | Discord application client secret. |\n| `DISCORD_REDIRECT_URL` | Yes | OAuth2 callback, ending with `/api/auth/callback`. Must be HTTPS in production. |\n| `JWT_SECRET` | Yes | Random secret of at least 32 bytes (`openssl rand -hex 32`). Startup fails if it is missing or too short. |\n| `OAPI_SERVICE_API_KEY` | No | Key for trusted server-to-server calls, with administrator rights. Never expose it to browser code. |\n| `RUST_LOG` | No | Log filter, for example `info,OAPI=debug,tower_http=debug`. |\n| `POCKETBASE_NETWORK` | No | Docker network shared with PocketBase (Compose only). Default: `pocketbase_network`. |\n\n## Testing and quality\n\nThe project follows a zero-warnings policy. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml))\nruns formatting, Clippy, tests, release build and a Semgrep scan on every push to `master` and\n`feat/*`, and on every pull request to `master`.\n\nRun the same checks locally before pushing:\n\n```bash\ncargo fmt --all -- --check\n```\n\n```bash\ncargo clippy --all-targets --all-features -- -D warnings\n```\n\n```bash\ncargo test --all-features\n```\n\n```bash\nnode --test tests/*.test.cjs\n```\n\n## Documentation\n\nDocumentation is written in French. English versions are available for some pages.\n\n| Topic | French | English |\n|:--- |:--- |:--- |\n| Architecture | [architecture.md](docs/architecture.md) | [EN](docs/en/architecture.md) |\n| Configuration | [configuration.md](docs/configuration.md) | [EN](docs/en/configuration.md) |\n| Authentication | [AUTH.md](docs/AUTH.md) | [EN](docs/en/AUTH.md) |\n| PocketBase integration | [pocketbase.md](docs/pocketbase.md) | [EN](docs/en/pocketbase.md) |\n| Image generation | [generation_images.md](docs/generation_images.md) | [EN](docs/en/generation_images.md) |\n| Monitoring | [monitoring.md](docs/monitoring.md) | [EN](docs/en/monitoring.md) |\n| Web interfaces | [interfaces.md](docs/interfaces.md) | — |\n| Badges | [badges.md](docs/badges.md) | — |\n| Friends API | [friends.md](docs/friends.md) | — |\n| Discord activity | [discord_statistics.md](docs/discord_statistics.md) | — |\n| ROM linking (`rom_` tokens) | [rom_auth.md](docs/rom_auth.md), [rom_contract.md](docs/rom_contract.md) | — |\n| Astro site integration | [astro.md](docs/astro.md) | — |\n| Daily tasks | [daily_tasks.md](docs/daily_tasks.md) | — |\n| Production deployment | [production.md](docs/production.md) | — |",
+      "type": "API REST",
+      "stack": [
+        "Rust"
+      ],
+      "status": "prod",
+      "started": "2026-05-19T23:06:56Z",
+      "ended": "",
+      "updated": "2026-12-09T01:40:19Z",
+      "featured": false,
+      "version": "v1.2.1",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/matheo-1712/OAPI"
+      },
+      "stars": 1,
+      "contribution": {
+        "commits": 165,
+        "total": 165,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": null,
       "org": null,
       "hidden": false,
       "sources": [
@@ -362,47 +434,11 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 11974,
+        "downloads": 12013,
         "followers": 22,
         "license": "MIT"
       },
       "org": "L-Antre-des-Loutres",
-      "hidden": false,
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "key": "matheo-1712/m.a.t.h.e.o",
-      "slug": "m-a-t-h-e-o",
-      "title": "M.A.T.H.E.O",
-      "summary": "Mon Assistant Technique Hautement Évolutif et Organisé",
-      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```",
-      "type": "",
-      "stack": [
-        "Rust"
-      ],
-      "status": "prod",
-      "started": "2026-10-07T20:45:15Z",
-      "ended": "",
-      "updated": "2026-11-10T00:34:53Z",
-      "featured": false,
-      "version": "v1.0.0",
-      "prerelease": false,
-      "image": null,
-      "links": {
-        "repo": "https://github.com/matheo-1712/M.A.T.H.E.O"
-      },
-      "stars": 1,
-      "contribution": {
-        "commits": 30,
-        "total": 30,
-        "rank": 1,
-        "contributors": 1
-      },
-      "gallery": [],
-      "modrinth": null,
-      "org": null,
       "hidden": false,
       "sources": [
         "github"
@@ -484,47 +520,11 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-08",
+        "lastSeenUp": "2026-12-09",
         "urls": {
           "https://antredesloutres.fr": true
         }
       }
-    },
-    {
-      "key": "matheo-1712/oapi",
-      "slug": "oapi",
-      "title": "OAPI",
-      "summary": "OAPI is a high-performance, asynchronous orchestration API built with Rust. It serves as the backbone logic for the Antre des Loutres community, handling complex image generation, real-time infrastructure monitoring, and external API integration.",
-      "body": "[-orange.svg)](https://www.rust-lang.org)\n\nOAPI is the asynchronous Rust API (Axum + Tokio) behind the *Antre des Loutres* community.\nIt generates Discord and Minecraft profile cards, monitors the community infrastructure,\nhandles Discord authentication and exposes community data stored in PocketBase.\n\n## Features\n\n| Area | Description |\n|:--- |:--- |\n| **Profile cards** | PNG summary cards for Discord and Minecraft profiles (messages, voice time, playtime, distance, blocks). Generation is skipped when the SHA-256 hash of the profile state is unchanged. |\n| **Monitoring** | Parallel health checks of HTTP(S) services and Minecraft servers (Server List Ping), with a web dashboard. |\n| **Authentication** | Discord OAuth2 login, stateless JWT session cookie, roles (`Admin`, `LoutreInvesti`, …), service API key for trusted servers and read-only `rom_` tokens for games. |\n| **Friends** | Friendship system between Discord accounts. |\n| **Badges** | Automatic badge attribution from Discord and Minecraft statistics, rules defined in `badges.yaml`. |\n| **Discord activity** | JSON endpoints for Discord activity statistics, with request limits. |\n| **Investor statistics** | PocketBase record counts, restricted to `LoutreInvesti` and `Admin` accounts. Returns `503` rather than partial data when the database fails. |\n| **Daily tasks** | Background scheduler: account purge, badge refresh, then Minecraft head and skin refresh from Mojang. |\n| **API documentation** | OpenAPI 3 specification generated with `utoipa`, served through Swagger UI. |\n\n## Architecture\n\nOAPI uses a layered architecture. Each layer only depends on the layers below it.\n\n| Layer | Directory | Responsibility |\n|:--- |:--- |:--- |\n| Routes | `src/routes/` | Router assembly and middleware (authentication, CORS, rate limiting). |\n| Handlers | `src/handlers/` | HTTP entry points: parameter extraction, status codes. |\n| Actions | `src/actions/` | Use-case orchestration and external data fetching. |\n| Services | `src/services/` | Business logic: image rendering, badges, scheduler, Mojang skins. |\n| Models | `src/models/` | Typed DTOs and OpenAPI schemas. |\n| Utils | `src/utils/` | PocketBase client, formatters, paths and constants. |\n\nStatic web pages are in `public/`, front-end tests in `tests/`, deployment files in `deploy/`.\nSee [docs/architecture.md](docs/architecture.md) for details.\n\n**External dependencies:** PocketBase (data storage), the Discord API (OAuth2, profiles) and the\nMojang API (Minecraft skins).\n\n## Prerequisites\n\n- [Rust](https://www.rust-lang.org/tools/install) stable, 1.85 or later (edition 2024)\n- [Node.js](https://nodejs.org) 18 or later, to run the front-end tests\n- A reachable PocketBase instance and its administrator credentials\n- A Discord application (client ID, client secret, redirect URL)\n- Docker and Docker Compose, for production deployment only\n\n### Environment variables\n\nDefined in `.env`, see [.env.example](.env.example). Never commit `.env`.\n\n| Variable | Required | Description |\n|:--- |:---: |:--- |\n| `OAPI_ENV` | Yes | `development` or `production`. |\n| `PB_URL` | Yes | PocketBase URL. |\n| `PB_EMAIL` | Yes | PocketBase administrator email. |\n| `PB_PASSWORD` | Yes | PocketBase administrator password. |\n| `DISCORD_CLIENT_ID` | Yes | Discord application client ID. |\n| `DISCORD_CLIENT_SECRET` | Yes | Discord application client secret. |\n| `DISCORD_REDIRECT_URL` | Yes | OAuth2 callback, ending with `/api/auth/callback`. Must be HTTPS in production. |\n| `JWT_SECRET` | Yes | Random secret of at least 32 bytes (`openssl rand -hex 32`). Startup fails if it is missing or too short. |\n| `OAPI_SERVICE_API_KEY` | No | Key for trusted server-to-server calls, with administrator rights. Never expose it to browser code. |\n| `RUST_LOG` | No | Log filter, for example `info,OAPI=debug,tower_http=debug`. |\n| `POCKETBASE_NETWORK` | No | Docker network shared with PocketBase (Compose only). Default: `pocketbase_network`. |\n\n## Testing and quality\n\nThe project follows a zero-warnings policy. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml))\nruns formatting, Clippy, tests, release build and a Semgrep scan on every push to `master` and\n`feat/*`, and on every pull request to `master`.\n\nRun the same checks locally before pushing:\n\n```bash\ncargo fmt --all -- --check\n```\n\n```bash\ncargo clippy --all-targets --all-features -- -D warnings\n```\n\n```bash\ncargo test --all-features\n```\n\n```bash\nnode --test tests/*.test.cjs\n```\n\n## Documentation\n\nDocumentation is written in French. English versions are available for some pages.\n\n| Topic | French | English |\n|:--- |:--- |:--- |\n| Architecture | [architecture.md](docs/architecture.md) | [EN](docs/en/architecture.md) |\n| Configuration | [configuration.md](docs/configuration.md) | [EN](docs/en/configuration.md) |\n| Authentication | [AUTH.md](docs/AUTH.md) | [EN](docs/en/AUTH.md) |\n| PocketBase integration | [pocketbase.md](docs/pocketbase.md) | [EN](docs/en/pocketbase.md) |\n| Image generation | [generation_images.md](docs/generation_images.md) | [EN](docs/en/generation_images.md) |\n| Monitoring | [monitoring.md](docs/monitoring.md) | [EN](docs/en/monitoring.md) |\n| Web interfaces | [interfaces.md](docs/interfaces.md) | — |\n| Badges | [badges.md](docs/badges.md) | — |\n| Friends API | [friends.md](docs/friends.md) | — |\n| Discord activity | [discord_statistics.md](docs/discord_statistics.md) | — |\n| ROM linking (`rom_` tokens) | [rom_auth.md](docs/rom_auth.md), [rom_contract.md](docs/rom_contract.md) | — |\n| Astro site integration | [astro.md](docs/astro.md) | — |\n| Daily tasks | [daily_tasks.md](docs/daily_tasks.md) | — |\n| Production deployment | [production.md](docs/production.md) | — |",
-      "type": "API REST",
-      "stack": [
-        "Rust"
-      ],
-      "status": "prod",
-      "started": "2026-05-19T23:06:56Z",
-      "ended": "",
-      "updated": "2026-10-26T01:40:57Z",
-      "featured": false,
-      "version": "v1.2.1",
-      "prerelease": false,
-      "image": null,
-      "links": {
-        "repo": "https://github.com/matheo-1712/OAPI"
-      },
-      "stars": 1,
-      "contribution": {
-        "commits": 165,
-        "total": 165,
-        "rank": 1,
-        "contributors": 1
-      },
-      "gallery": [],
-      "modrinth": null,
-      "org": null,
-      "hidden": false,
-      "sources": [
-        "github"
-      ]
     },
     {
       "key": "l-antre-des-loutres/otterbots",
@@ -1159,7 +1159,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-08",
+        "lastSeenUp": "2026-12-09",
         "urls": {
           "https://antredesloutres.fr": true
         }
