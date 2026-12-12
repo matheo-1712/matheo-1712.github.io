@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:04:01.215Z",
+  "generated": "2026-12-12T20:50:41.913Z",
   "count": 21,
   "projects": [
     {
@@ -117,7 +117,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 5691,
+        "downloads": 5760,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -434,7 +434,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12053,
+        "downloads": 12070,
         "followers": 22,
         "license": "MIT"
       },
@@ -520,7 +520,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-11",
+        "lastSeenUp": "2026-12-12",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -1159,7 +1159,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-11",
+        "lastSeenUp": "2026-12-12",
         "urls": {
           "https://antredesloutres.fr": true
         }
