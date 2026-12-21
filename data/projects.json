@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:16:50.653Z",
+  "generated": "2026-12-21T15:22:30.868Z",
   "count": 24,
   "projects": [
     {
@@ -23,7 +23,8 @@
       "image": "https://cdn.modrinth.com/data/GC58bFHM/3bf877dff9d979aac58d4df761f378cd57210cdb_96.webp",
       "links": {
         "repo": "https://github.com/L-Antre-des-Loutres/Cobblemon-RLM",
-        "demo": "https://modrinth.com/datapack/cobblemon-rlm"
+        "demo": "https://modrinth.com/datapack/cobblemon-rlm",
+        "wiki": "https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki"
       },
       "stars": 1,
       "contribution": {
@@ -268,7 +269,8 @@
       "image": "https://cdn.modrinth.com/data/khlinTrc/48634cdcb9d1f1c196f1335a6d3b798379a54085.png",
       "links": {
         "repo": "https://github.com/matheo-1712/cobblemon-trainers",
-        "demo": "https://modrinth.com/mod/cobblemon-trainers-rerebleue"
+        "demo": "https://modrinth.com/mod/cobblemon-trainers-rerebleue",
+        "pages": "https://matheo-1712.github.io/cobblemon-trainers/"
       },
       "stars": 2,
       "contribution": {
@@ -545,7 +547,8 @@
       "prerelease": false,
       "image": null,
       "links": {
-        "repo": "https://github.com/L-Antre-des-Loutres/Otterbots"
+        "repo": "https://github.com/L-Antre-des-Loutres/Otterbots",
+        "wiki": "https://github.com/L-Antre-des-Loutres/Otterbots/wiki"
       },
       "stars": 1,
       "contribution": {
@@ -629,7 +632,8 @@
       "image": null,
       "links": {
         "repo": "https://github.com/matheo-1712/cobblemon-league-screen",
-        "demo": "https://modrinth.com/mod/cobblemon-league-screen"
+        "demo": "https://modrinth.com/mod/cobblemon-league-screen",
+        "pages": "https://matheo-1712.github.io/cobblemon-league-screen/"
       },
       "stars": 0,
       "contribution": {
@@ -704,9 +708,11 @@
       "featured": false,
       "version": "v0.1.2",
       "prerelease": true,
-      "image": null,
+      "image": "https://cdn.modrinth.com/data/rsr566i9/e4e7be43c1f77d71ae11b1a137d66cc04f72369d_96.webp",
       "links": {
-        "repo": "https://github.com/L-Antre-des-Loutres/cobblemon-solstice"
+        "repo": "https://github.com/L-Antre-des-Loutres/cobblemon-solstice",
+        "demo": "https://modrinth.com/datapack/cobblemon-solstice",
+        "wiki": "https://github.com/L-Antre-des-Loutres/cobblemon-solstice/wiki"
       },
       "stars": 0,
       "contribution": {
@@ -715,8 +721,79 @@
         "rank": 1,
         "contributors": 1
       },
-      "gallery": [],
-      "modrinth": null,
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/fff66923a053ab509da6526ef4ed71329972eb23.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/fff66923a053ab509da6526ef4ed71329972eb23.png",
+          "title": "Solstice Turtwig",
+          "description": "The Solstice form of Turtwig.",
+          "featured": true,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/926a0f06a76e084059e5885e39242c487dba3b9f.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/926a0f06a76e084059e5885e39242c487dba3b9f.png",
+          "title": "Solstice Grotle",
+          "description": "The Solstice form of Grotle.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/c6911bf655627db35365899230938565fed46476.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/c6911bf655627db35365899230938565fed46476.png",
+          "title": "Solstice Torterra",
+          "description": "The Solstice form of Torterra.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/ed84d6081ce9adc94d3c04ec764437e9961d6af2.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/ed84d6081ce9adc94d3c04ec764437e9961d6af2.png",
+          "title": "Solstice Popplio",
+          "description": "The Solstice form of Popplio.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/e2b1db9c5bfd2dfcd7d78df61e5d872248875560.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/e2b1db9c5bfd2dfcd7d78df61e5d872248875560.png",
+          "title": "Solstice Brionne",
+          "description": "The Solstice form of Brionne.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/cf57ad25371b4ef2f5b83835ef80c52e808d24db.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/cf57ad25371b4ef2f5b83835ef80c52e808d24db.png",
+          "title": "Solstice Primarina",
+          "description": "The Solstice form of Primarina.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/5d4ca332e6a1fd9c8af6d7e932244309688e9769.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/5d4ca332e6a1fd9c8af6d7e932244309688e9769.png",
+          "title": "Solstice Archen",
+          "description": "The Solstice form of Archen.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/4c6ad384bd4a0897a474c82f53384e887218651a.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/4c6ad384bd4a0897a474c82f53384e887218651a.png",
+          "title": "Solstice Archeops",
+          "description": "The Solstice form of Archeops.",
+          "featured": false,
+          "source": "modrinth"
+        }
+      ],
+      "modrinth": {
+        "slug": "cobblemon-solstice",
+        "url": "https://modrinth.com/project/cobblemon-solstice",
+        "downloads": 26,
+        "followers": 0,
+        "license": "MIT"
+      },
       "org": "L-Antre-des-Loutres",
       "hidden": false,
       "sources": [
