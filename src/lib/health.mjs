@@ -12,6 +12,7 @@ const THIRD_PARTY = [
   "modrinth.com",
   "curseforge.com",
   "github.com",
+  "github.io",
   "gitlab.com",
   "npmjs.com",
   "crates.io",

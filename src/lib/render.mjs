@@ -142,13 +142,21 @@ function period(project) {
 const LIENS = {
   repo: { label: "code", icone: "code" },
   demo: { label: "site", icone: "site" },
+  pages: { label: "site", icone: "site" },
+  wiki: { label: "wiki", icone: "doc" },
   docs: { label: "doc", icone: "doc" },
+  modrinth: { label: "modrinth", icone: "telecharger" },
   download: { label: "télécharger", icone: "telecharger" },
   package: { label: "paquet", icone: "paquet" },
 };
 
 const linkLabel = (key) => (LIENS[key] || {}).label || key;
-const linkIcone = (key) => icone((LIENS[key] || {}).icone || "");
+export const linkIcone = (key) => icone((LIENS[key] || {}).icone || "");
+
+// Le champ Website d'un depot pointe souvent vers Modrinth : l'appeler « site »
+// le confondrait avec le vrai site du projet.
+export const linkKind = (key, url) =>
+  key === "demo" && /^https?:\/\/(www\.)?modrinth\.com\//.test(url) ? "modrinth" : key;
 
 // Un lien vers un service eteint n'est pas propose : mieux vaut ne rien
 // afficher qu'envoyer le lecteur sur une page morte. L'information reste
@@ -161,9 +169,10 @@ function projectLinks(project, { detailHref } = {}) {
   if (detailHref) parts.push(`<a href="${attr(detailHref)}">${icone("details")}détails</a>`);
   for (const [key, url] of Object.entries(project.links || {})) {
     if (!url || linkIsDead(project, url)) continue;
+    const kind = linkKind(key, url);
     parts.push(
-      `<a href="${attr(url)}" target="_blank" rel="noopener noreferrer">${linkIcone(key)}${esc(
-        linkLabel(key)
+      `<a href="${attr(url)}" target="_blank" rel="noopener noreferrer">${linkIcone(kind)}${esc(
+        linkLabel(kind)
       )}</a>`
     );
   }

@@ -232,6 +232,29 @@ de la vignette.
 Les images sont contenues dans un cadre 16/9 sans être rognées : une capture
 verticale d'application mobile reste entière, avec des marges latérales.
 
+## Wiki et site github.io
+
+À chaque collecte, deux adresses sont sondées pour chaque dépôt GitHub, sans
+rien avoir à déclarer :
+
+| Lien | Adresse | Bouton |
+|---|---|---|
+| `wiki` | `github.com/<owner>/<repo>/wiki` | wiki |
+| `pages` | `<owner>.github.io/<repo>/` | site |
+
+Un wiki activé mais vide n'est pas affiché : GitHub redirige alors vers
+l'accueil du dépôt. Si une sonde échoue (panne, limitation de débit), le lien
+de la collecte précédente est conservé.
+
+Pour forcer une adresse ou masquer un bouton, déclarer le lien dans
+`portfolio.md` ou `data/overrides.yml` :
+
+```yaml
+links:
+  wiki: null      # jamais de bouton wiki
+  pages: "https://exemple.fr"
+```
+
 ## État des services
 
 `status` dit où en est le **code**. Il ne dit rien de l'état du **service** :

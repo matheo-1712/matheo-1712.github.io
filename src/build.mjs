@@ -10,7 +10,9 @@ import {
   esc,
   icone,
   layout,
+  linkIcone,
   linkIsDead,
+  linkKind,
   markdown,
   projectRow,
   statusLabel,
@@ -378,6 +380,15 @@ function indexPage(profile, data, detailSlugs, notes, assetVersion) {
   });
 }
 
+const DETAIL_LABEL = {
+  repo: "voir le code",
+  demo: "voir le site",
+  pages: "voir le site",
+  wiki: "wiki",
+  docs: "documentation",
+  modrinth: "voir sur Modrinth",
+};
+
 function detailPage(profile, project, assetVersion, allProjects) {
   const seo = profile.seo || {};
   const base = project.links?.repo ? `${project.links.repo}/raw/HEAD` : null;
@@ -426,12 +437,12 @@ function detailPage(profile, project, assetVersion, allProjects) {
 
   const links = Object.entries(project.links || {})
     .filter(([, url]) => url && !linkIsDead(project, url))
-    .map(
-      ([key, url]) =>
-        `<a class="btn" href="${attr(url)}" target="_blank" rel="noopener noreferrer">${icone(
-          { repo: "code", demo: "site", docs: "doc", download: "telecharger" }[key] || ""
-        )}${esc({ repo: "voir le code", demo: "voir le site", docs: "documentation" }[key] || key)}</a>`
-    )
+    .map(([key, url]) => {
+      const kind = linkKind(key, url);
+      return `<a class="btn" href="${attr(url)}" target="_blank" rel="noopener noreferrer">${linkIcone(
+        kind
+      )}${esc(DETAIL_LABEL[kind] || kind)}</a>`;
+    })
     .join("");
 
   const linkAlias = (a) =>

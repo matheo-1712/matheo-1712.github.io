@@ -8,6 +8,7 @@ import YAML from "yaml";
 
 import * as gh from "./lib/gh.mjs";
 import { fetchProjects as fetchPocketbase } from "./lib/pb.mjs";
+import { attachDocsLinks } from "./lib/docs-links.mjs";
 import { checkUrls } from "./lib/health.mjs";
 import * as modrinth from "./lib/modrinth.mjs";
 import { collectRepoGallery } from "./lib/repo-gallery.mjs";
@@ -292,6 +293,15 @@ async function main() {
       }
     }
     if (!trouves) log("  aucun projet publie sur Modrinth");
+  }
+
+  // Wiki GitHub et site GitHub Pages : apres Modrinth, dont la detection lit les
+  // liens declares, et avant l'etat des services.
+  {
+    log("Wikis et sites github.io");
+    const found = await attachDocsLinks(projects, await readPreviousProjects());
+    for (const f of found) log(`    ${f.title} — ${f.key} : ${f.url}`);
+    if (!found.length) log("  aucun");
   }
 
   // Etat des services : verifie a chaque collecte, car c'est la seule donnee
