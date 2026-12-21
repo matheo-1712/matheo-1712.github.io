@@ -519,7 +519,7 @@
       ],
       "service": {
         "up": true,
-        "uncertain": false,
+        "uncertain": true,
         "lastSeenUp": "2026-12-21",
         "urls": {
           "https://antredesloutres.fr": true
@@ -1159,12 +1159,13 @@
       ],
       "service": {
         "up": true,
-        "uncertain": false,
+        "uncertain": true,
         "lastSeenUp": "2026-12-21",
         "urls": {
           "https://antredesloutres.fr": true
         }
       }
     }
-  ]
+  ],
+  "healthChecked": "2026-12-21T14:57:42.974Z"
 }
