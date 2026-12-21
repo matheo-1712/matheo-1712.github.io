@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:36:52.766Z",
+  "generated": "2026-12-21T15:56:46.990Z",
   "count": 24,
   "projects": [
     {
@@ -238,7 +238,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12394,
+        "downloads": 12395,
         "followers": 22,
         "license": "MIT"
       },
@@ -364,7 +364,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 6565,
+        "downloads": 6566,
         "followers": 19,
         "license": "CC0-1.0"
       },
