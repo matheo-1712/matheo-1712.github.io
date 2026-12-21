@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:09:58.372Z",
-  "count": 23,
+  "generated": "2026-12-21T15:13:35.679Z",
+  "count": 24,
   "projects": [
     {
       "key": "l-antre-des-loutres/cobblemon-rlm",
@@ -790,6 +790,42 @@
       "gallery": [],
       "modrinth": null,
       "org": "L-Antre-des-Loutres",
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "key": "albanpouch/gestabox",
+      "slug": "gestabox",
+      "title": "GestaBox",
+      "summary": "Base de données SQLite en Rust pour gérer des missions, des employés, des clients et des sous-traitants. Projet mené en équipe.",
+      "body": "",
+      "type": "",
+      "stack": [
+        "Rust"
+      ],
+      "status": "wip",
+      "started": "2026-01-27T09:44:21Z",
+      "ended": "",
+      "updated": "2026-04-23T15:10:07Z",
+      "featured": false,
+      "version": "",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/albanPouch/GestaBox"
+      },
+      "stars": 1,
+      "contribution": {
+        "commits": 14,
+        "total": 31,
+        "rank": 2,
+        "contributors": 3
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": "albanPouch",
       "hidden": false,
       "sources": [
         "github"
