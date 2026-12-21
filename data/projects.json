@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:29:29.088Z",
+  "generated": "2026-12-21T15:35:23.602Z",
   "count": 24,
   "projects": [
     {
@@ -790,7 +790,7 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 26,
+        "downloads": 27,
         "followers": 0,
         "license": "MIT"
       },
