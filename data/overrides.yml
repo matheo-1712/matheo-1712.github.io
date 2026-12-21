@@ -55,3 +55,7 @@ matheo-1712/citlali:
       title: "Système d'autocomplétion"
     - url: "img/shots/citlali/profil.webp"
       title: "Profil de l'utilisateur via la commande /get-uid"
+
+# Le depot n'a ni description ni README : sans ce resume, la carte serait vide.
+albanpouch/gestabox:
+  summary: "Base de données SQLite en Rust pour gérer des missions, des employés, des clients et des sous-traitants. Projet mené en équipe."

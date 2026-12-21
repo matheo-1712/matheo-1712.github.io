@@ -52,6 +52,15 @@ async function collectGithub(config) {
   const uniq = new Map();
   for (const r of raw) if (!uniq.has(r.full_name.toLowerCase())) uniq.set(r.full_name.toLowerCase(), r);
 
+  // La liste include peut viser un depot qui n'appartient ni a `users` ni a `orgs`
+  // (projet mene chez quelqu'un d'autre) : il faut alors le demander un par un.
+  for (const name of config.include || []) {
+    if (uniq.has(name.toLowerCase())) continue;
+    const repo = await gh.getRepo(name);
+    if (repo) uniq.set(repo.full_name.toLowerCase(), repo);
+    else warn(`${name} : depot introuvable, verifie data/sources.yml`);
+  }
+
   const candidates = [...uniq.values()].filter((r) => !exclude.has(r.full_name.toLowerCase()));
   log(`  ${candidates.length} repos candidats`);
 

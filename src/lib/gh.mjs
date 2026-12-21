@@ -103,6 +103,9 @@ async function paginate(path) {
 export const listUserRepos = (user) => paginate(`/users/${user}/repos?sort=updated`);
 export const listOrgRepos = (org) => paginate(`/orgs/${org}/repos?sort=updated`);
 
+// Un depot precis, ou null s'il n'existe pas (ou plus).
+export const getRepo = (fullName) => api(`/repos/${fullName}`, { allow404: true });
+
 // Langages d'outillage : presents dans presque tous les repos, ils ne disent
 // rien du projet. On ne les garde que s'ils en sont le langage principal.
 const TOOLING = new Set([
