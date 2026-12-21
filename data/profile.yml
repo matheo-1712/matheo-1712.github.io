@@ -8,6 +8,7 @@ identity:
   email: "perod.matheo@gmail.com"
   github: "matheo-1712"
   linkedin: "https://www.linkedin.com/in/mathéo-perodeau"
+  modrinth: "rerebleue"
   # Chemin relatif : le site fonctionne aussi bien a la racine du domaine
   # que dans un sous-chemin (/portfolio/).
   cv: "cv.pdf"
