@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T13:09:02.717Z",
-  "count": 21,
+  "generated": "2026-12-21T15:09:58.372Z",
+  "count": 23,
   "projects": [
     {
       "key": "l-antre-des-loutres/cobblemon-rlm",
@@ -237,7 +237,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12392,
+        "downloads": 12394,
         "followers": 22,
         "license": "MIT"
       },
@@ -362,7 +362,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 6560,
+        "downloads": 6564,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -641,6 +641,83 @@
       "gallery": [],
       "modrinth": null,
       "org": null,
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "key": "matheo-1712/cobblemon-megatrainers",
+      "slug": "cobblemon-megatrainers",
+      "title": "Cobblemon Megatrainers",
+      "summary": "Mega Trainers est un pack open source pour Cobblemon Trainers qui ajoute un dresseur pour chaque Méga-Évolution. Bats-le, et il te remet sa méga-gemme.",
+      "body": "<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-megatrainers/refs/heads/master/media/logo.png\" alt=\"Logo Cobblemon Trainers\"/>\n\nMega Trainers est un pack open source pour Cobblemon Trainers qui ajoute un dresseur pour chaque Méga-Évolution. Bats-le, et il te remet sa méga-gemme.\n\n## Fonctionnalités\n\n- **81 dresseurs**: un spécialiste par Méga-Évolution de [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown), Dracaufeu, Mewtwo et Raichu comptant double (X et Y)\n- **Une méga-gemme en récompense**: battre le spécialiste de Dracaufeu X donne la Dracaufite X, une seule fois, et la revanche reste possible\n- **Des équipes complètes**: chaque dresseur méga-évolue et joue une équipe construite autour de son Pokémon, en simple ou en double\n- **Deux catégories**: les Méga-Évolutions classiques et celles de Pokémon Légendes Z-A\n- **Traduit en français et en anglais**, avec des répliques différentes d'un dresseur à l'autre\n\n## Prérequis\n\n- Minecraft 1.21.1\n- [Cobblemon](https://modrinth.com/mod/cobblemon)\n- [Cobblemon Trainers](https://modrinth.com/mod/khlinTrc) 2.0.0+\n- [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown)\n\n## Installation\n\nTélécharge la dernière version depuis les [releases](https://github.com/matheo-1712/cobblemon-megatrainers/releases), puis au choix:\n\n- place le `.jar` dans ton dossier `mods`, à côté de Cobblemon Trainers;\n- ou place le `.zip` à la fois dans `saves/<monde>/datapacks` et dans `resourcepacks`: le data pack apporte les dresseurs, le resource pack leurs noms et leurs répliques.\n\n## Dresseurs\n\n### Disponibles\n\nLes dresseurs prêts à combattre, avec leur équipe complète (13 sur 81):\n\n| Pokémon | Méga-gemme | Combat |\n| --- | --- | --- |\n| Blizzaroi | Blizzarite | Double |\n| Absol | Absolite | Double |\n| Ptéra | Ptéraïte | Simple |\n| Galeking | Galekingite | Double |\n| Alakazam | Alakazamite | Double |\n| Altaria | Altarite | Simple |\n| Pharamp | Pharampite | Triple |\n| Nanméouïe | Nanméouïte | Simple |\n| Branette | Branettite | Simple |\n| Dardargnan | Dardargnite | Double |\n| Tortank | Tortankite | Simple |\n| Braségali | Braségalite | Simple |\n| Camérupt | Camérupite | Simple |\n\n### Catégories\n\n<details>\n<summary><b>Méga-Évolutions</b> (47 dresseurs)</summary>\n\nLes Méga-Évolutions des jeux précédents, de Méga-Florizarre à Méga-Diancie.\n\n</details>\n\n<details>\n<summary><b>Méga-Évolutions - Z-A</b> (34 dresseurs)</summary>\n\nLes nouvelles Méga-Évolutions de Pokémon Légendes Z-A, comme Méga-Dracolosse, Méga-Amphinobi ou Méga-Raichu X et Y.\n\n</details>",
+      "type": "",
+      "stack": [],
+      "status": "wip",
+      "started": "2026-08-27T18:12:45Z",
+      "ended": "",
+      "updated": "2026-12-10T05:05:42Z",
+      "featured": false,
+      "version": "v0.3.2",
+      "prerelease": true,
+      "image": "https://cdn.modrinth.com/data/mK1J3Nm8/cabcdb4d3253ecb456094199aaeab4f3946007e7_96.webp",
+      "links": {
+        "repo": "https://github.com/matheo-1712/cobblemon-megatrainers",
+        "demo": "https://modrinth.com/datapack/cobblemon-mega-trainers"
+      },
+      "stars": 0,
+      "contribution": {
+        "commits": 32,
+        "total": 32,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": {
+        "slug": "cobblemon-mega-trainers",
+        "url": "https://modrinth.com/project/cobblemon-mega-trainers",
+        "downloads": 721,
+        "followers": 2,
+        "license": "MIT"
+      },
+      "org": null,
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "key": "l-antre-des-loutres/cobblemon-solstice",
+      "slug": "cobblemon-solstice",
+      "title": "Cobblemon Solstice",
+      "summary": "Cobblemon Solstice est un addon open source pour Cobblemon qui ajoute des formes régionales inspirées des solstices.",
+      "body": "Cobblemon Solstice est un addon open source pour Cobblemon qui ajoute des formes régionales inspirées des solstices.\n\n## Fonctionnalités\n\n- **Formes de Solstice**: des Pokémon avec leurs propres modèles, types, stats et attaques\n- **Signatures**: un talent et une attaque inédits pour le dernier stade de la famille\n- **Nouveaux fossiles**: des fossiles inédits à découvrir et à faire revivre\n- **Apparitions naturelles**: les formes se trouvent dans les biomes de leur saison\n- **Pokédex**: une région Solstice regroupe toutes les formes\n\n## Prérequis\n\n- Minecraft 1.21.1\n- [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8.4\n\n## Installation\n\nTu peux installer l'addon de deux façons:\n\n- **Avec Fabric ou NeoForge**: place `cobblemon-solstice-<version>.jar` dans `mods/`, avec Cobblemon et Fabric API (pour Fabric). Le pack est chargé automatiquement.\n- **Sans loader de mods**: copie `cobblemon-solstice-<version>.zip` dans `saves/<monde>/datapacks/` (`world/datapacks/` sur un serveur) et dans `resourcepacks/`, puis active-le dans les options du jeu.\n\nAvec l'installation en datapack, relance ensuite le monde: `/reload` ne suffit pas.\n\n## Documentation\n\nTout le détail est sur le [wiki](https://github.com/matheo-1712/cobblemon-solstice/wiki).",
+      "type": "",
+      "stack": [
+        "JavaScript"
+      ],
+      "status": "wip",
+      "started": "2026-12-10T23:10:03Z",
+      "ended": "",
+      "updated": "2026-12-20T23:38:54Z",
+      "featured": false,
+      "version": "v0.1.2",
+      "prerelease": true,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/L-Antre-des-Loutres/cobblemon-solstice"
+      },
+      "stars": 0,
+      "contribution": {
+        "commits": 47,
+        "total": 47,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": "L-Antre-des-Loutres",
       "hidden": false,
       "sources": [
         "github"
@@ -1166,6 +1243,5 @@
         }
       }
     }
-  ],
-  "healthChecked": "2026-12-21T15:02:50.076Z"
+  ]
 }
