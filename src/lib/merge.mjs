@@ -45,13 +45,15 @@ export function mergeLayers({ gh, pmd, pb, ovr }) {
   const b = pb || {};
   const g = gh || {};
 
-  const stack = first(
-    toArray(o.stack),
-    toArray(p.stack ?? p.tags ?? p.technologies),
-    [b.language_prog, b.framework, b.module].filter(Boolean),
-    g.languages,
-    []
-  );
+  // `first` ignore les tableaux vides : sans ce repli, un depot sans langage
+  // detecte (un datapack, par exemple) ferait echouer toute la collecte.
+  const stack =
+    first(
+      toArray(o.stack),
+      toArray(p.stack ?? p.tags ?? p.technologies),
+      [b.language_prog, b.framework, b.module].filter(Boolean),
+      g.languages
+    ) || [];
 
   const links = { ...(g.links || {}), ...(b.links || {}), ...(p.links || {}), ...(o.links || {}) };
   if (g.links?.repo && !links.repo) links.repo = g.links.repo;
