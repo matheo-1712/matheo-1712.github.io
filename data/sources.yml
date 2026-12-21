@@ -31,7 +31,6 @@ github:
     - "LP-Applications-Web-Angers-2025-2026/HiddenInk"
     - "LP-Applications-Web-Angers-2025-2026/projet2"
     - "L-Antre-des-Loutres/Olderisoutre"
-    - "L-Antre-des-Loutres/Oldisoutre"
     - "albanPouch/GestaBox"
     - "matheo-1712/M.A.T.H.E.O"
     - "matheo-1712/cobblemon-league-screen"
@@ -54,7 +53,7 @@ github:
     - "matheo-1712/matheo-1712"
 
 pocketbase:
-  enabled: true
+  enabled: false
   url: "https://pocketbase.antredesloutres.fr"
   collection: "projects"
   # Laisse vide si la regle de list de la collection est publique.
