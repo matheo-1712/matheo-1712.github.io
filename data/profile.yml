@@ -3,7 +3,7 @@
 
 identity:
   name: "Mathéo Pérodeau"
-  role: "Développeur backend & infrastructure"
+  role: "Développeur web full stack"
   location: "Angers, France"
   email: "perod.matheo@gmail.com"
   github: "matheo-1712"
@@ -16,8 +16,8 @@ identity:
 
 # L'accroche : une a deux phrases, concretes. Ce que tu fais, pas ce que tu aimes.
 headline: >
-  Je construis et j'exploite l'infrastructure d'une communauté de joueurs :
-  APIs en Rust et TypeScript, bots Discord, gestion de serveurs de jeu.
+  Je construis et j'exploite les applications d'une communauté de joueurs :
+  site web en Astro et React, APIs en Rust et TypeScript, bots Discord.
 
 # Une precision qui ancre l'accroche. Facultatif.
 subline: >
@@ -35,10 +35,10 @@ facts:
 
 # Regroupees par usage reel, pas par liste de buzzwords.
 skills:
-  - group: "Backend"
-    items: ["TypeScript", "Rust", "PHP", "Java", "Python"]
-  - group: "Web"
-    items: ["Node.js", "Express", "Axum", "Laravel", "Next.js", "Astro"]
+  - group: "Front-end"
+    items: ["TypeScript", "JavaScript", "React", "Next.js", "Astro", "Tailwind CSS"]
+  - group: "Back-end"
+    items: ["Node.js", "Express", "Rust", "Axum", "PHP", "Laravel", "Java", "Python"]
   - group: "Données"
     items: ["SQL", "MariaDB", "PocketBase"]
   - group: "Infrastructure"
@@ -94,6 +94,6 @@ languages:
   - { name: "Anglais", level: "C1" }
 
 seo:
-  title: "Mathéo Pérodeau — Développeur backend & infrastructure"
-  description: "Portfolio de Mathéo Pérodeau, développeur backend et infrastructure. APIs Rust et TypeScript, bots Discord, gestion de serveurs de jeu."
+  title: "Mathéo Pérodeau — Développeur web full stack"
+  description: "Portfolio de Mathéo Pérodeau, développeur web full stack. Sites en Astro et React, APIs en Rust et TypeScript, bots Discord."
   url: "https://matheo-1712.github.io"
