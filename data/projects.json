@@ -1,7 +1,46 @@
 {
-  "generated": "2026-12-22T12:47:50.618Z",
+  "generated": "2026-12-23T12:26:01.399Z",
   "count": 24,
   "projects": [
+    {
+      "key": "matheo-1712/cobblemon-league-screen",
+      "slug": "cobblemon-league-screen",
+      "title": "Cobblemon League Screen",
+      "summary": "Cobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le combat comme dans les combats de ligue de l'anime à Cobblemon.",
+      "body": "<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/logo-plain.png\" alt=\"Logo Cobblemon League Screen\"/>\n\nCobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le combat comme dans les combats de ligue de l'anime à Cobblemon.\n\n## Fonctionnalités\n\n- **Écran de ligue**: pose des blocs d'écran pour construire un mur de la taille que tu veux, et il affiche l'équipe du joueur et son statut en direct\n- **Terminal d'inscription**: relie jusqu'à 8 écrans, puis clique sur le terminal pendant un combat pour l'afficher à l'écran\n- **Arène**: définis une zone dans le terminal d'inscription, et l'écran se lance tout seul quand deux dresseurs s'affrontent dedans\n- **Thèmes**: change l'apparence de l'écran depuis le menu du terminal, ou ajoute tes propres thèmes avec un data pack\n- Compatible avec **Cobblemon Trainers** (optionnel)\n\n## Prérequis\n\n- Minecraft 1.21.1\n- Fabric Loader 0.19.5+\n- [Fabric API](https://modrinth.com/mod/fabric-api)\n- [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)\n- [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8.0+\n- [Cobblemon Trainers](https://modrinth.com/mod/khlinTrc) 2.0.0+ (optionnel)\n\n## Installation\n\nTélécharge la dernière version depuis les [releases](https://github.com/matheo-1712/cobblemon-league-screen/releases) et place le `.jar` dans ton dossier `mods`.\n\n## Crafts\n\n### Écran de ligue\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/craft-league_screen.png\" alt=\"Craft de l'écran de ligue\"/>\n\n### Terminal d'inscription\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/craft-registration_terminal.png\" alt=\"Craft du terminal d'inscription\"/>\n\n## Thèmes inclus\n\nPour changer de thème, accroupis-toi et fais un clic droit sur le terminal d'inscription, puis ouvre l'onglet **Thème**.\n\n<details>\n<summary><b>Thème par défaut</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-default.png\" alt=\"Thème par défaut\"/>\n\n</details>\n\n<details>\n<summary><b>Glace & Feu</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-ice_fire.png\" alt=\"Fond du thème Glace & Feu\"/>\n\n</details>\n\n<details>\n<summary><b>Couronne</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-couronne.png\" alt=\"Fond du thème Couronne\"/>\n\n</details>\n\n<details>\n<summary><b>Soleil & Lune</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-sun_moon.png\" alt=\"Fond du thème Soleil & Lune\"/>\n\n</details>\n\n## Datapack\n\nTu peux créer tes propres thèmes d'écran avec un data pack: couleurs, place des Pokémon, portraits des dresseurs, images et textes. Tout est expliqué dans le [guide des data packs](docs/DATAPACK.fr.md).\n\nIci seront listés les thèmes créés par les joueurs, pour changer le look de ton écran sans rien écrire.\n\n*Aucun thème pour l'instant.*\n\nTu as créé un thème et tu veux qu'il soit dans la liste? Ouvre une [issue sur GitHub](https://github.com/matheo-1712/cobblemon-league-screen/issues) avec son lien.",
+      "type": "",
+      "stack": [
+        "Kotlin",
+        "JavaScript"
+      ],
+      "status": "prod",
+      "started": "2026-11-18T20:54:10Z",
+      "ended": "",
+      "updated": "2026-12-23T00:27:29Z",
+      "featured": false,
+      "version": "v1.0.0",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/matheo-1712/cobblemon-league-screen",
+        "demo": "https://modrinth.com/mod/cobblemon-league-screen",
+        "pages": "https://matheo-1712.github.io/cobblemon-league-screen/"
+      },
+      "stars": 0,
+      "contribution": {
+        "commits": 71,
+        "total": 71,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": null,
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
     {
       "key": "l-antre-des-loutres/cobblemon-rlm",
       "slug": "cobblemon-rlm",
@@ -238,7 +277,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12446,
+        "downloads": 12484,
         "followers": 22,
         "license": "MIT"
       },
@@ -262,9 +301,9 @@
       "status": "prod",
       "started": "2026-08-15T15:04:01Z",
       "ended": "",
-      "updated": "2026-12-16T04:51:42Z",
+      "updated": "2026-12-23T00:39:17Z",
       "featured": false,
-      "version": "v2.4.0",
+      "version": "v2.5.0",
       "prerelease": false,
       "image": "https://cdn.modrinth.com/data/khlinTrc/48634cdcb9d1f1c196f1335a6d3b798379a54085.png",
       "links": {
@@ -274,8 +313,8 @@
       },
       "stars": 2,
       "contribution": {
-        "commits": 340,
-        "total": 344,
+        "commits": 366,
+        "total": 370,
         "rank": 1,
         "contributors": 3
       },
@@ -364,7 +403,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 6640,
+        "downloads": 6733,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -379,7 +418,7 @@
       "slug": "m-a-t-h-e-o",
       "title": "M.A.T.H.E.O",
       "summary": "Mon Assistant Technique Hautement Évolutif et Organisé",
-      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```\n\n## Modifier les messages\n\nAucun texte envoyé sur Telegram n'est écrit dans le code: chaque crate a son fichier `messages.toml`.\n\n| Fichier | Messages |\n|---|---|\n| `crates/matheo/messages.toml` | Message de démarrage |\n| `crates/matheo-telegram/messages.toml` | Réponses à /start, /ping, /id |\n| `crates/matheo-api/messages.toml` | Notifications reçues via `POST /notify` |\n| `crates/matheo-scheduler/messages.toml` | Bonjour de 8h, erreur du bilan Modrinth |\n| `crates/matheo-github/messages.toml` | Nouvelles issues GitHub |\n| `crates/matheo-modrinth/messages.toml` | Bilan Modrinth quotidien (y compris noms des jours et des mois) |\n\nLes `{mots}` entre accolades sont remplacés au moment de l'envoi; chaque fichier explique lesquels sont disponibles.\nLes fichiers sont inclus dans le programme à la compilation: après une modification, lance `cargo test` pour vérifier, puis recompile (`docker compose up -d --build` sur le VPS). Si un fichier est mal écrit, le bot refuse de démarrer et indique lequel.\n\nSeul le texte de `/help` reste dans le code: il est généré à partir des commentaires `///` de `crates/matheo-telegram/src/commands.rs`.\n\n## Déployer sur un VPS avec Docker\n\nSur le VPS (Docker et le plugin Compose installés):\n\n```bash\ngit clone https://github.com/matheo-1712/M.A.T.H.E.O.git\ncd M.A.T.H.E.O\ncp.env.example.env\nnano.env # remplis le token Telegram, le chat_id, API_KEY, GITHUB_USERNAME…\ndocker compose up -d --build # compile puis lance le bot en arrière-plan\n```\n\n Arrête le bot sur ton PC avant: un même bot Telegram ne peut pas être lancé deux fois en même temps.\n\n| Action | Commande |\n|---|---|\n| Voir les logs | `docker compose logs -f` |\n| Mettre à jour | `git pull && docker compose up -d --build` |\n| Redémarrer | `docker compose restart` |\n| Arrêter | `docker compose down` |\n\n- L'API écoute sur `127.0.0.1:3000`: seulement joignable depuis le VPS. Pour l'exposer, passe par un reverse proxy (Nginx, Caddy) ou change le port dans `docker-compose.yml`.\n- Les issues GitHub déjà vues sont gardées dans le volume `matheo-data`: elles survivent aux mises à jour. `docker compose down -v` les efface.",
+      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```\n\n## Commandes Telegram\n\n| Commande | Réponse |\n|---|---|\n| `/help` | La liste des commandes |\n| `/ping` | Vérifie que le bot est réveillé |\n| `/id` | L'identifiant de la conversation |\n| `/modrinth` | Le bilan Modrinth d'hier |\n| `/modrinth 3` | Le bilan d'il y a 3 jours (de 1 à 365) |\n| `/modrinth semaine` | Le total des 7 derniers jours complets |\n\n`/modrinth` demande un `MODRINTH_TOKEN` dans le `.env`, comme le bilan automatique de 9h.\n\n## Alerte de validation Modrinth\n\nToutes les 10 minutes, le bot regarde si un de tes projets vient d'être validé, refusé ou retenu par les modérateurs, et te prévient. Pour l'activer:\n\n1. mets ton pseudo Modrinth dans `MODRINTH_USERNAME` (`.env`);\n2. ajoute les droits « Read projects » et « Read organizations » à ton token. Sans eux, Modrinth cache les projets en attente ou refusés **sans renvoyer d'erreur**.\n\nAu premier lancement, le bot annonce combien de projets il suit et combien sont en attente: c'est le moyen de vérifier que les droits sont bien là. Les projets de tes organisations Modrinth sont suivis aussi.\n\n## Modifier les messages\n\nAucun texte envoyé sur Telegram n'est écrit dans le code: chaque crate a son fichier `messages.toml`.\n\n| Fichier | Messages |\n|---|---|\n| `crates/matheo/messages.toml` | Message de démarrage |\n| `crates/matheo-telegram/messages.toml` | Réponses à /start, /ping, /id, erreurs de /modrinth |\n| `crates/matheo-api/messages.toml` | Notifications reçues via `POST /notify` |\n| `crates/matheo-scheduler/messages.toml` | Bonjour de 8h, erreur du bilan Modrinth |\n| `crates/matheo-github/messages.toml` | Nouvelles issues GitHub |\n| `crates/matheo-modrinth/messages.toml` | Bilan Modrinth, à 9h et avec /modrinth (y compris noms des jours et des mois), alerte de validation |\n\nLes `{mots}` entre accolades sont remplacés au moment de l'envoi; chaque fichier explique lesquels sont disponibles.\nLes fichiers sont inclus dans le programme à la compilation: après une modification, lance `cargo test` pour vérifier, puis recompile (`docker compose up -d --build` sur le VPS). Si un fichier est mal écrit, le bot refuse de démarrer et indique lequel.\n\nSeul le texte de `/help` reste dans le code: il est généré à partir des commentaires `///` de `crates/matheo-telegram/src/commands.rs`.\n\n## Déployer sur un VPS avec Docker\n\nSur le VPS (Docker et le plugin Compose installés):\n\n```bash\ngit clone https://github.com/matheo-1712/M.A.T.H.E.O.git\ncd M.A.T.H.E.O\ncp.env.example.env\nnano.env # remplis le token Telegram, le chat_id, API_KEY, GITHUB_USERNAME…\ndocker compose up -d --build # compile puis lance le bot en arrière-plan\n```\n\n Arrête le bot sur ton PC avant: un même bot Telegram ne peut pas être lancé deux fois en même temps.\n\n| Action | Commande |\n|---|---|\n| Voir les logs | `docker compose logs -f` |\n| Mettre à jour | `git pull && docker compose up -d --build` |\n| Redémarrer | `docker compose restart` |\n| Arrêter | `docker compose down` |\n\n- L'API écoute sur `127.0.0.1:3000`: seulement joignable depuis le VPS. Pour l'exposer, passe par un reverse proxy (Nginx, Caddy) ou change le port dans `docker-compose.yml`.\n- Les issues GitHub déjà vues et le statut des projets Modrinth sont gardés dans le volume `matheo-data`: ils survivent aux mises à jour. `docker compose down -v` les efface.",
       "type": "",
       "stack": [
         "Rust"
@@ -387,7 +426,7 @@
       "status": "prod",
       "started": "2026-10-07T20:45:15Z",
       "ended": "",
-      "updated": "2026-12-22T00:00:29Z",
+      "updated": "2026-12-22T21:14:19Z",
       "featured": false,
       "version": "v1.2.0",
       "prerelease": false,
@@ -397,8 +436,8 @@
       },
       "stars": 1,
       "contribution": {
-        "commits": 44,
-        "total": 44,
+        "commits": 47,
+        "total": 47,
         "rank": 1,
         "contributors": 1
       },
@@ -612,45 +651,6 @@
       ]
     },
     {
-      "key": "matheo-1712/cobblemon-league-screen",
-      "slug": "cobblemon-league-screen",
-      "title": "Cobblemon League Screen",
-      "summary": "Cobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le combat comme dans les combats de ligue de l'anime à Cobblemon.",
-      "body": "<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/logo-plain.png\" alt=\"Logo Cobblemon League Screen\"/>\n\nCobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le combat comme dans les combats de ligue de l'anime à Cobblemon.\n\n## Fonctionnalités\n\n- **Écran de ligue**: pose des blocs d'écran pour construire un mur de la taille que tu veux, et il affiche l'équipe du joueur et son statut en direct\n- **Terminal d'inscription**: relie jusqu'à 8 écrans, puis clique sur le terminal pendant un combat pour l'afficher à l'écran\n- **Arène**: définis une zone dans le terminal d'inscription, et l'écran se lance tout seul quand deux dresseurs s'affrontent dedans\n- **Thèmes**: change l'apparence de l'écran depuis le menu du terminal, ou ajoute tes propres thèmes avec un data pack\n- Compatible avec **Cobblemon Trainers** (optionnel)\n\n## Prérequis\n\n- Minecraft 1.21.1\n- Fabric Loader 0.19.5+\n- [Fabric API](https://modrinth.com/mod/fabric-api)\n- [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)\n- [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8.0+\n- [Cobblemon Trainers](https://modrinth.com/mod/khlinTrc) 2.0.0+ (optionnel)\n\n## Installation\n\nTélécharge la dernière version depuis les [releases](https://github.com/matheo-1712/cobblemon-league-screen/releases) et place le `.jar` dans ton dossier `mods`.\n\n## Crafts\n\n### Écran de ligue\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/craft-league_screen.png\" alt=\"Craft de l'écran de ligue\"/>\n\n### Terminal d'inscription\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/craft-registration_terminal.png\" alt=\"Craft du terminal d'inscription\"/>\n\n## Thèmes inclus\n\nPour changer de thème, accroupis-toi et fais un clic droit sur le terminal d'inscription, puis ouvre l'onglet **Thème**.\n\n<details>\n<summary><b>Glace & Feu</b> (par défaut)</summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-ice_fire.png\" alt=\"Fond du thème Glace & Feu\"/>\n\n</details>\n\n<details>\n<summary><b>Couronne</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-couronne.png\" alt=\"Fond du thème Couronne\"/>\n\n</details>\n\n<details>\n<summary><b>Soleil & Lune</b></summary>\n\n<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-sun_moon.png\" alt=\"Fond du thème Soleil & Lune\"/>\n\n</details>\n\n## Datapack\n\nTu peux créer tes propres thèmes d'écran avec un data pack: couleurs, place des Pokémon, portraits des dresseurs, images et textes. Tout est expliqué dans le [guide des data packs](docs/DATAPACK.fr.md).\n\nIci seront listés les thèmes créés par les joueurs, pour changer le look de ton écran sans rien écrire.\n\n*Aucun thème pour l'instant.*\n\nTu as créé un thème et tu veux qu'il soit dans la liste? Ouvre une [issue sur GitHub](https://github.com/matheo-1712/cobblemon-league-screen/issues) avec son lien.",
-      "type": "",
-      "stack": [
-        "Kotlin",
-        "JavaScript"
-      ],
-      "status": "wip",
-      "started": "2026-11-18T20:54:10Z",
-      "ended": "",
-      "updated": "2026-12-21T16:15:28Z",
-      "featured": false,
-      "version": "v0.3.0",
-      "prerelease": true,
-      "image": null,
-      "links": {
-        "repo": "https://github.com/matheo-1712/cobblemon-league-screen",
-        "demo": "https://modrinth.com/mod/cobblemon-league-screen",
-        "pages": "https://matheo-1712.github.io/cobblemon-league-screen/"
-      },
-      "stars": 0,
-      "contribution": {
-        "commits": 59,
-        "total": 59,
-        "rank": 1,
-        "contributors": 1
-      },
-      "gallery": [],
-      "modrinth": null,
-      "org": null,
-      "hidden": false,
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "key": "matheo-1712/cobblemon-megatrainers",
       "slug": "cobblemon-megatrainers",
       "title": "Cobblemon Megatrainers",
@@ -681,7 +681,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 741,
+        "downloads": 755,
         "followers": 2,
         "license": "MIT"
       },
@@ -704,7 +704,7 @@
       "status": "wip",
       "started": "2026-12-10T23:10:03Z",
       "ended": "",
-      "updated": "2026-12-22T01:13:37Z",
+      "updated": "2026-12-22T15:25:16Z",
       "featured": false,
       "version": "v0.2.0",
       "prerelease": true,
@@ -716,8 +716,8 @@
       },
       "stars": 1,
       "contribution": {
-        "commits": 56,
-        "total": 56,
+        "commits": 62,
+        "total": 62,
         "rank": 1,
         "contributors": 1
       },
@@ -806,8 +806,8 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 148,
-        "followers": 4,
+        "downloads": 226,
+        "followers": 5,
         "license": "MIT"
       },
       "org": "L-Antre-des-Loutres",
