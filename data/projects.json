@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:26:01.399Z",
+  "generated": "2026-12-24T12:34:50.932Z",
   "count": 24,
   "projects": [
     {
@@ -277,7 +277,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12484,
+        "downloads": 12510,
         "followers": 22,
         "license": "MIT"
       },
@@ -403,7 +403,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 6733,
+        "downloads": 6816,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -560,8 +560,8 @@
       ],
       "service": {
         "up": true,
-        "uncertain": true,
-        "lastSeenUp": "2026-12-21",
+        "uncertain": false,
+        "lastSeenUp": "2026-12-24",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -681,7 +681,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 755,
+        "downloads": 777,
         "followers": 2,
         "license": "MIT"
       },
@@ -704,9 +704,9 @@
       "status": "wip",
       "started": "2026-12-10T23:10:03Z",
       "ended": "",
-      "updated": "2026-12-22T15:25:16Z",
+      "updated": "2026-12-23T22:30:57Z",
       "featured": false,
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "prerelease": true,
       "image": "https://cdn.modrinth.com/data/rsr566i9/e4e7be43c1f77d71ae11b1a137d66cc04f72369d_96.webp",
       "links": {
@@ -743,6 +743,30 @@
           "full": "https://cdn.modrinth.com/data/rsr566i9/images/c6911bf655627db35365899230938565fed46476.png",
           "title": "Solstice Torterra",
           "description": "The Solstice form of Torterra.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/77eaacc030e1ead27c92a17e1eb33e8758172b1e.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/77eaacc030e1ead27c92a17e1eb33e8758172b1e.png",
+          "title": "Solstice Tepig",
+          "description": "The Solstice form of Tepig.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/387aa0bdbc8d496ba85689522da3b4037d4f8941.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/387aa0bdbc8d496ba85689522da3b4037d4f8941.png",
+          "title": "Solstice Pignite",
+          "description": "The Solstice form of Pignite.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/2c2e19dcc8bff5e21888dba4fea4a8860b1ecf51.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/2c2e19dcc8bff5e21888dba4fea4a8860b1ecf51.png",
+          "title": "Solstice Emboar",
+          "description": "The Solstice form of Emboar.",
           "featured": false,
           "source": "modrinth"
         },
@@ -806,7 +830,7 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 226,
+        "downloads": 322,
         "followers": 5,
         "license": "MIT"
       },
@@ -1365,8 +1389,8 @@
       ],
       "service": {
         "up": true,
-        "uncertain": true,
-        "lastSeenUp": "2026-12-21",
+        "uncertain": false,
+        "lastSeenUp": "2026-12-24",
         "urls": {
           "https://antredesloutres.fr": true
         }
