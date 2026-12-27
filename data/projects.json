@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:45:39.988Z",
+  "generated": "2026-12-27T11:53:12.550Z",
   "count": 24,
   "projects": [
     {
@@ -20,7 +20,7 @@
       "featured": false,
       "version": "v1.0.0",
       "prerelease": false,
-      "image": null,
+      "image": "https://cdn.modrinth.com/data/GlK2CoPH/5cee3ed6bd1dd9b44e8ea30b6554eba5bbbf38c2_96.webp",
       "links": {
         "repo": "https://github.com/matheo-1712/cobblemon-league-screen",
         "demo": "https://modrinth.com/mod/cobblemon-league-screen",
@@ -33,8 +33,63 @@
         "rank": 1,
         "contributors": 1
       },
-      "gallery": [],
-      "modrinth": null,
+      "gallery": [
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/71a030047f48fdbfc46151a1834ff4608e212997_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/71a030047f48fdbfc46151a1834ff4608e212997.png",
+          "title": "Default theme",
+          "description": "",
+          "featured": true,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/4eab97c0ec4919c5691404ad5c22ec305c458ab0_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/4eab97c0ec4919c5691404ad5c22ec305c458ab0.png",
+          "title": "Cobblemon Battle League Screen",
+          "description": "",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/9fa2c58933f73d7fac19fba3841ef3b20bfdf7f2_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/9fa2c58933f73d7fac19fba3841ef3b20bfdf7f2.png",
+          "title": "Registration Terminal Interface",
+          "description": "",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/1eb38e46132b445a3052943597a4e3742167a82b_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/1eb38e46132b445a3052943597a4e3742167a82b.png",
+          "title": "Registration Terminal Interface",
+          "description": "",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/f2d400c8e85545810f9fa2f541daed30511effcb_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/f2d400c8e85545810f9fa2f541daed30511effcb.png",
+          "title": "Registration Terminal Interface",
+          "description": "",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/GlK2CoPH/images/5b4889095651238b41bce734dae1e00f30bc7c9a_350.webp",
+          "full": "https://cdn.modrinth.com/data/GlK2CoPH/images/5b4889095651238b41bce734dae1e00f30bc7c9a.png",
+          "title": "Ice and Fire theme",
+          "description": "",
+          "featured": false,
+          "source": "modrinth"
+        }
+      ],
+      "modrinth": {
+        "slug": "cobblemon-league-screen",
+        "url": "https://modrinth.com/project/cobblemon-league-screen",
+        "downloads": 19,
+        "followers": 1,
+        "license": "MIT"
+      },
       "org": null,
       "hidden": false,
       "sources": [
@@ -277,7 +332,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12553,
+        "downloads": 12590,
         "followers": 22,
         "license": "MIT"
       },
@@ -403,7 +458,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 6968,
+        "downloads": 7047,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -560,7 +615,7 @@
       ],
       "service": {
         "up": true,
-        "uncertain": false,
+        "uncertain": true,
         "lastSeenUp": "2026-12-26",
         "urls": {
           "https://antredesloutres.fr": true
@@ -681,7 +736,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 814,
+        "downloads": 826,
         "followers": 2,
         "license": "MIT"
       },
@@ -830,7 +885,7 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 422,
+        "downloads": 467,
         "followers": 5,
         "license": "MIT"
       },
@@ -1389,7 +1444,7 @@
       ],
       "service": {
         "up": true,
-        "uncertain": false,
+        "uncertain": true,
         "lastSeenUp": "2026-12-26",
         "urls": {
           "https://antredesloutres.fr": true
