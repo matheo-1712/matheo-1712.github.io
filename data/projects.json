@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:53:12.550Z",
+  "generated": "2026-12-28T14:29:27.591Z",
   "count": 24,
   "projects": [
     {
@@ -86,7 +86,7 @@
       "modrinth": {
         "slug": "cobblemon-league-screen",
         "url": "https://modrinth.com/project/cobblemon-league-screen",
-        "downloads": 19,
+        "downloads": 81,
         "followers": 1,
         "license": "MIT"
       },
@@ -332,7 +332,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12590,
+        "downloads": 12652,
         "followers": 22,
         "license": "MIT"
       },
@@ -347,7 +347,7 @@
       "slug": "cobblemon-trainers",
       "title": "Cobblemon Trainers",
       "summary": "Make your own trainers, or drop in a datapack that brings them",
-      "body": "<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-trainers/refs/heads/master/assets/logo.png\" alt=\"Logo Cobblemon Trainers\"/>\n\nCobblemon Trainers est un mod Minecraft open source qui ajoute à Cobblemon de vrais dresseurs Pokémon, chacun écrit dans un simple fichier JSON de datapack.\n\nAucun dresseur n'apparaît tout seul: il est là parce qu'un administrateur l'a posé, ou parce qu'un joueur l'a appelé.\n\n## Fonctionnalités\n\n- **Vrais combats de dresseur**: clic droit, boîte de dialogue, puis combat en simple, double ou triple, avec sa musique de combat\n- **Équipes Showdown**: colle un export de Pokémon Showdown, objets, talents, natures, EV/IV et chromatiques compris\n- **Écran de versus**: annonce un champion avant le combat, façon Noir et Blanc, et se dessine calque par calque en datapack\n- **Bloc de dresseur**: un bloc invisible qui garde un dresseur à son poste et le fait revenir s'il est battu ou s'éloigne, même dans une structure\n- **Appel depuis le Battle Phone**: un dresseur ne vient que là où il l'a dit (biome, structure, heure, météo…)\n- **Skins**: celui d'un compte Minecraft, une image livrée par le pack ou un modèle NPC personnalisé\n- **Tenues**: armure, Poké Ball en main et objets clés portés sur sept endroits du corps\n- **Progression**: catégories, conditions pour être défié, revanches, récompenses et advancements\n- **IA réglable**: six niveaux de difficulté, du premier adversaire au champion qui joue pour gagner\n- **Gimmicks**: méga-évolution, Z-Move, dynamax et téracristal\n- **Dresseurs inclus**: des dresseurs iconiques prêts à combattre, et quelques secrets à débloquer\n- Compatible avec **Cobblemon BattlePhone** et **Cobblemon: Mega Showdown** (optionnels)\n\n## Prérequis\n\n- Minecraft 1.21.1\n- Java 21\n- **Fabric**: Fabric Loader 0.19.5+, [Fabric API](https://modrinth.com/mod/fabric-api) et [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)\n- **NeoForge**: NeoForge 21.1.251+ et [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) 5.12+\n- [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8.0+\n- Cobblemon BattlePhone (optionnel)\n- [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown) (optionnel, pour la méga-évolution, le Z-Move et le dynamax)\n\n## Installation\n\nTélécharge la dernière version depuis [Modrinth](https://modrinth.com/mod/khlinTrc) ou les [releases](https://github.com/matheo-1712/cobblemon-trainers/releases) et place le `.jar` de ton loader dans ton dossier `mods`.\n\nEn multijoueur, le mod doit être installé **sur le serveur et chez chaque joueur**.\n\n## Commandes\n\n```\n/cobblemontrainers spawn <id> [<x> <y> <z>]\n/cobblemontrainers list [<joueur>]\n/cobblemontrainers defeat <id|all> [<joueurs>] [reset]\n/cobblemontrainers debugai\n/cobblemontrainers testintro <intro> [nombre_pokemon] [niveau]\n```\n\nToutes demandent d'être opérateur. Le détail de chaque commande et du bloc de dresseur est dans [docs/COMMANDS.md](docs/COMMANDS.md).\n\n## Le Battle Phone\n\nLes joueurs n'ont pas de commande: ils ont le **Battle Phone**, livré par le mod compagnon **Cobblemon BattlePhone**. Il liste les dresseurs du monde, ce qu'ils rapportent, ceux déjà vaincus, et permet d'appeler ceux qui déclarent un lieu.\n\n## Datapack\n\nChaque dresseur est un fichier JSON dans `data/<namespace>/cobblemontrainers/trainers/`. Le plus simple pour en écrire est l'**[éditeur en ligne](https://matheo-1712.github.io/cobblemon-trainers/)**: tous les champs avec leur aide, l'aperçu animé de l'écran de versus, tes musiques et tes skins, et le pack entier qui se télécharge en `.zip`.\n\nTout est expliqué dans la [documentation](docs/README.md), et le [guide des datapacks](docs/DATAPACK.md) en est la référence. Un pack d'exemple est joint à chaque [release](https://github.com/matheo-1712/cobblemon-trainers/releases) (`exemple_trainer_datapack.zip`), à poser tel quel dans `mods/`.\n\nIci sont listés les packs créés avec le mod, pour avoir des dresseurs à affronter sans rien écrire:\n\n- [Cobblemon: Mega Trainers](https://modrinth.com/datapack/cobblemon-mega-trainers): un dresseur par méga-évolution de Cobblemon: Mega Showdown, par [matheo-1712](https://github.com/matheo-1712)\n\nTu as créé un pack et tu veux qu'il soit dans la liste? Ouvre une [issue sur GitHub](https://github.com/matheo-1712/cobblemon-trainers/issues) avec son lien.\n\n## Développement\n\nLa structure du projet, les commandes Gradle et la publication d'une release sont dans [docs/DEVELOPPEMENT.md](docs/DEVELOPPEMENT.md).",
+      "body": "<img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-trainers/refs/heads/master/assets/logo.png\" alt=\"Logo Cobblemon Trainers\"/>\n\nCobblemon Trainers est un mod Minecraft open source qui ajoute à Cobblemon de vrais dresseurs Pokémon, chacun écrit dans un simple fichier JSON de datapack.\n\nAucun dresseur n'apparaît tout seul: il est là parce qu'un administrateur l'a posé, ou parce qu'un joueur l'a appelé.\n\n## Fonctionnalités\n\n- **Vrais combats de dresseur**: clic droit, boîte de dialogue, puis combat en simple, double ou triple, avec sa musique de combat\n- **Équipes Showdown**: colle un export de Pokémon Showdown, objets, talents, natures, EV/IV et chromatiques compris\n- **Écran de versus**: annonce un champion avant le combat, façon Noir et Blanc, et se dessine calque par calque en datapack\n- **Bloc de dresseur**: un bloc invisible qui garde un dresseur à son poste et le fait revenir s'il est battu ou s'éloigne, même dans une structure\n- **Battle Phone**: l'objet qui liste les dresseurs et les ligues du monde, et qui appelle un dresseur là où il l'a dit (biome, structure, heure, météo…)\n- **Skins**: celui d'un compte Minecraft, une image livrée par le pack ou un modèle NPC personnalisé\n- **Tenues**: armure, Poké Ball en main et objets clés portés sur sept endroits du corps\n- **Progression**: catégories, conditions pour être défié, revanches, récompenses et advancements\n- **IA réglable**: six niveaux de difficulté, du premier adversaire au champion qui joue pour gagner\n- **Gimmicks**: méga-évolution, Z-Move, dynamax et téracristal\n- **Dresseurs inclus**: des dresseurs iconiques prêts à combattre, et quelques secrets à débloquer\n- Compatible avec **Cobblemon: Mega Showdown** (optionnel)\n\n## Prérequis\n\n- Minecraft 1.21.1\n- Java 21\n- **Fabric**: Fabric Loader 0.19.5+, [Fabric API](https://modrinth.com/mod/fabric-api) et [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)\n- **NeoForge**: NeoForge 21.1.251+ et [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) 5.12+\n- [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8.0+\n- [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown) (optionnel, pour la méga-évolution, le Z-Move et le dynamax)\n\n## Installation\n\nTélécharge la dernière version depuis [Modrinth](https://modrinth.com/mod/khlinTrc) ou les [releases](https://github.com/matheo-1712/cobblemon-trainers/releases) et place le `.jar` de ton loader dans ton dossier `mods`.\n\nEn multijoueur, le mod doit être installé **sur le serveur et chez chaque joueur**.\n\n## Commandes\n\n```\n/cobblemontrainers help\n/cobblemontrainers spawn <id> [<x> <y> <z>]\n/cobblemontrainers list [<joueur>]\n/cobblemontrainers defeat <id|all> [<joueurs>] [reset]\n/cobblemontrainers disable (trainer <id> | pack <namespace> | list)\n/cobblemontrainers enable (trainer <id> | pack <namespace>)\n/cobblemontrainers config reload\n/cobblemontrainers debugai\n/cobblemontrainers testintro <intro> [nombre_pokemon] [niveau]\n```\n\nToutes demandent d'être opérateur. Le détail de chaque commande et du bloc de dresseur est dans [docs/COMMANDS.md](docs/COMMANDS.md), et les réglages du serveur dans [docs/CONFIGURATION.md](docs/CONFIGURATION.md).\n\n## Le Battle Phone\n\nLes joueurs n'ont pas de commande: ils ont le **Battle Phone**. Clic droit pour l'ouvrir, ou la touche **B** (réglable) quand il est n'importe où dans l'inventaire. Il se rouvre là où on l'a laissé.\n\nIl a deux écrans: on agit sur celui du bas, et celui du haut montre ce qui aide à décider - ta progression et qui est appelable dans ton biome, l'aperçu du dresseur ou de la ligue que tu survoles, ta propre équipe avec ses niveaux et ses PV face à un adversaire, et le dresseur en personne pendant un appel. Les deux touches de gauche changent d'onglet, celles de droite passent au dresseur ou au pack précédent et suivant, comme les flèches du clavier.\n\n- **Dresseurs**: la liste par pack et par catégorie, avec une recherche et des filtres (à battre, appelables ici, revanche, verrouillés). La fiche d'un dresseur montre son équipe une fois vaincu, ses récompenses, son lieu, ce qu'il manque pour le défier et le délai avant la revanche.\n- **Ligues**: l'hôte, les dresseurs à battre dans l'ordre et les récompenses. Pour s'inscrire, il faut toujours aller voir l'hôte.\n- **Appeler**: le dresseur répond dans le téléphone, et dit où il arrive ou pourquoi il ne vient pas.\n\nIl existe en bleu, noir, vert, rose, rouge, blanc et jaune, et se fabrique avec un noigrume de sa couleur:\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/matheo-1712/cobblemon-trainers/refs/heads/master/assets/battle_phone_craft.png\" alt=\"Battle Phone recipe\"></p>\n\n> **Cobblemon BattlePhone**, le mod à part qui livrait le téléphone, ne sert plus et n'est pas compatible: retire-le. Les téléphones déjà dans un monde sont conservés.\n\n## Datapack\n\nChaque dresseur est un fichier JSON dans `data/<namespace>/cobblemontrainers/trainers/`. Le plus simple pour en écrire est l'**[éditeur en ligne](https://matheo-1712.github.io/cobblemon-trainers/)**: tous les champs avec leur aide, l'aperçu animé de l'écran de versus, tes musiques et tes skins, et le pack entier qui se télécharge en `.zip`.\n\nTout est expliqué dans la [documentation](docs/README.md), et le [guide des datapacks](docs/DATAPACK.md) en est la référence. Un pack d'exemple est joint à chaque [release](https://github.com/matheo-1712/cobblemon-trainers/releases) (`exemple_trainer_datapack.zip`), à poser tel quel dans `mods/`.\n\nIci sont listés les packs créés avec le mod, pour avoir des dresseurs à affronter sans rien écrire:\n\n- [Cobblemon: Mega Trainers](https://modrinth.com/datapack/cobblemon-mega-trainers): un dresseur par méga-évolution de Cobblemon: Mega Showdown, par [matheo-1712](https://github.com/matheo-1712)\n\nTu as créé un pack et tu veux qu'il soit dans la liste? Ouvre une [issue sur GitHub](https://github.com/matheo-1712/cobblemon-trainers/issues) avec son lien.\n\n## Développement\n\nLa structure du projet, les commandes Gradle et la publication d'une release sont dans [docs/DEVELOPPEMENT.md](docs/DEVELOPPEMENT.md).",
       "type": "",
       "stack": [
         "Kotlin",
@@ -356,9 +356,9 @@
       "status": "prod",
       "started": "2026-08-15T15:04:01Z",
       "ended": "",
-      "updated": "2026-12-23T00:39:17Z",
+      "updated": "2026-12-28T12:30:42Z",
       "featured": false,
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "prerelease": false,
       "image": "https://cdn.modrinth.com/data/khlinTrc/48634cdcb9d1f1c196f1335a6d3b798379a54085.png",
       "links": {
@@ -368,8 +368,8 @@
       },
       "stars": 2,
       "contribution": {
-        "commits": 366,
-        "total": 370,
+        "commits": 377,
+        "total": 381,
         "rank": 1,
         "contributors": 3
       },
@@ -458,7 +458,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 7047,
+        "downloads": 7148,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -473,7 +473,7 @@
       "slug": "m-a-t-h-e-o",
       "title": "M.A.T.H.E.O",
       "summary": "Mon Assistant Technique Hautement Évolutif et Organisé",
-      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```\n\n## Commandes Telegram\n\n| Commande | Réponse |\n|---|---|\n| `/help` | La liste des commandes |\n| `/ping` | Vérifie que le bot est réveillé |\n| `/id` | L'identifiant de la conversation |\n| `/modrinth` | Le bilan Modrinth d'hier |\n| `/modrinth 3` | Le bilan d'il y a 3 jours (de 1 à 365) |\n| `/modrinth semaine` | Le total des 7 derniers jours complets |\n\n`/modrinth` demande un `MODRINTH_TOKEN` dans le `.env`, comme le bilan automatique de 9h.\n\n## Alerte de validation Modrinth\n\nToutes les 10 minutes, le bot regarde si un de tes projets vient d'être validé, refusé ou retenu par les modérateurs, et te prévient. Pour l'activer:\n\n1. mets ton pseudo Modrinth dans `MODRINTH_USERNAME` (`.env`);\n2. ajoute les droits « Read projects » et « Read organizations » à ton token. Sans eux, Modrinth cache les projets en attente ou refusés **sans renvoyer d'erreur**.\n\nAu premier lancement, le bot annonce combien de projets il suit et combien sont en attente: c'est le moyen de vérifier que les droits sont bien là. Les projets de tes organisations Modrinth sont suivis aussi.\n\n## Modifier les messages\n\nAucun texte envoyé sur Telegram n'est écrit dans le code: chaque crate a son fichier `messages.toml`.\n\n| Fichier | Messages |\n|---|---|\n| `crates/matheo/messages.toml` | Message de démarrage |\n| `crates/matheo-telegram/messages.toml` | Réponses à /start, /ping, /id, erreurs de /modrinth |\n| `crates/matheo-api/messages.toml` | Notifications reçues via `POST /notify` |\n| `crates/matheo-scheduler/messages.toml` | Bonjour de 8h, erreur du bilan Modrinth |\n| `crates/matheo-github/messages.toml` | Nouvelles issues GitHub |\n| `crates/matheo-modrinth/messages.toml` | Bilan Modrinth, à 9h et avec /modrinth (y compris noms des jours et des mois), alerte de validation |\n\nLes `{mots}` entre accolades sont remplacés au moment de l'envoi; chaque fichier explique lesquels sont disponibles.\nLes fichiers sont inclus dans le programme à la compilation: après une modification, lance `cargo test` pour vérifier, puis recompile (`docker compose up -d --build` sur le VPS). Si un fichier est mal écrit, le bot refuse de démarrer et indique lequel.\n\nSeul le texte de `/help` reste dans le code: il est généré à partir des commentaires `///` de `crates/matheo-telegram/src/commands.rs`.\n\n## Déployer sur un VPS avec Docker\n\nSur le VPS (Docker et le plugin Compose installés):\n\n```bash\ngit clone https://github.com/matheo-1712/M.A.T.H.E.O.git\ncd M.A.T.H.E.O\ncp.env.example.env\nnano.env # remplis le token Telegram, le chat_id, API_KEY, GITHUB_USERNAME…\ndocker compose up -d --build # compile puis lance le bot en arrière-plan\n```\n\n Arrête le bot sur ton PC avant: un même bot Telegram ne peut pas être lancé deux fois en même temps.\n\n| Action | Commande |\n|---|---|\n| Voir les logs | `docker compose logs -f` |\n| Mettre à jour | `git pull && docker compose up -d --build` |\n| Redémarrer | `docker compose restart` |\n| Arrêter | `docker compose down` |\n\n- L'API écoute sur `127.0.0.1:3000`: seulement joignable depuis le VPS. Pour l'exposer, passe par un reverse proxy (Nginx, Caddy) ou change le port dans `docker-compose.yml`.\n- Les issues GitHub déjà vues et le statut des projets Modrinth sont gardés dans le volume `matheo-data`: ils survivent aux mises à jour. `docker compose down -v` les efface.",
+      "body": "Assistant du quotidien en Rust qui parle sur Telegram, reçoit des infos via une API et lance des tâches quotidiennes.\n\n```bash\ncargo run\n```\n\n## Commandes Telegram\n\n| Commande | Réponse |\n|---|---|\n| `/help` | La liste des commandes |\n| `/ping` | Vérifie que le bot est réveillé |\n| `/id` | L'identifiant de la conversation |\n| `/modrinth` | Le bilan Modrinth d'hier |\n| `/modrinth 3` | Le bilan d'il y a 3 jours (de 1 à 365) |\n| `/modrinth semaine` | Le total des 7 derniers jours complets |\n| `/modrinth total` | Tout depuis la création de ton premier projet, détaillé projet par projet, avec ta part des revenus |\n\n`/modrinth` demande un `MODRINTH_TOKEN` dans le `.env`, comme le bilan automatique de 9h.\n\nTous ces bilans comptent aussi les projets de tes organisations, à condition que `MODRINTH_USERNAME` soit rempli: sans lui, seuls les projets dont tu es directement membre sont comptés, et `/modrinth total` est indisponible. Les revenus d'un projet sont ceux de toute son équipe; seul `/modrinth total` indique en plus ce que tu as gagné toi.\n\n## Alerte de validation Modrinth\n\nToutes les 10 minutes, le bot regarde si un de tes projets vient d'être validé, refusé ou retenu par les modérateurs, et te prévient. Pour l'activer:\n\n1. mets ton pseudo Modrinth dans `MODRINTH_USERNAME` (`.env`);\n2. ajoute les droits « Read projects » et « Read organizations » à ton token. Sans eux, Modrinth cache les projets en attente ou refusés **sans renvoyer d'erreur**.\n\nAu premier lancement, le bot annonce combien de projets il suit et combien sont en attente: c'est le moyen de vérifier que les droits sont bien là. Les projets de tes organisations Modrinth sont suivis aussi.\n\n## Modifier les messages\n\nAucun texte envoyé sur Telegram n'est écrit dans le code: chaque crate a son fichier `messages.toml`.\n\n| Fichier | Messages |\n|---|---|\n| `crates/matheo/messages.toml` | Message de démarrage |\n| `crates/matheo-telegram/messages.toml` | Réponses à /start, /ping, /id, erreurs de /modrinth |\n| `crates/matheo-api/messages.toml` | Notifications reçues via `POST /notify` |\n| `crates/matheo-scheduler/messages.toml` | Bonjour de 8h, erreur du bilan Modrinth |\n| `crates/matheo-github/messages.toml` | Nouvelles issues GitHub |\n| `crates/matheo-modrinth/messages.toml` | Bilan Modrinth, à 9h et avec /modrinth (y compris noms des jours et des mois), alerte de validation |\n\nLes `{mots}` entre accolades sont remplacés au moment de l'envoi; chaque fichier explique lesquels sont disponibles.\nLes fichiers sont inclus dans le programme à la compilation: après une modification, lance `cargo test` pour vérifier, puis recompile (`docker compose up -d --build` sur le VPS). Si un fichier est mal écrit, le bot refuse de démarrer et indique lequel.\n\nSeul le texte de `/help` reste dans le code: il est généré à partir des commentaires `///` de `crates/matheo-telegram/src/commands.rs`.\n\n## Déployer sur un VPS avec Docker\n\nSur le VPS (Docker et le plugin Compose installés):\n\n```bash\ngit clone https://github.com/matheo-1712/M.A.T.H.E.O.git\ncd M.A.T.H.E.O\ncp.env.example.env\nnano.env # remplis le token Telegram, le chat_id, API_KEY, GITHUB_USERNAME…\ndocker compose up -d --build # compile puis lance le bot en arrière-plan\n```\n\n Arrête le bot sur ton PC avant: un même bot Telegram ne peut pas être lancé deux fois en même temps.\n\n| Action | Commande |\n|---|---|\n| Voir les logs | `docker compose logs -f` |\n| Mettre à jour | `git pull && docker compose up -d --build` |\n| Redémarrer | `docker compose restart` |\n| Arrêter | `docker compose down` |\n\n- L'API écoute sur `127.0.0.1:3000`: seulement joignable depuis le VPS. Pour l'exposer, passe par un reverse proxy (Nginx, Caddy) ou change le port dans `docker-compose.yml`.\n- Les issues GitHub déjà vues et le statut des projets Modrinth sont gardés dans le volume `matheo-data`: ils survivent aux mises à jour. `docker compose down -v` les efface.",
       "type": "",
       "stack": [
         "Rust"
@@ -481,7 +481,7 @@
       "status": "prod",
       "started": "2026-10-07T20:45:15Z",
       "ended": "",
-      "updated": "2026-12-22T21:14:19Z",
+      "updated": "2026-12-27T20:44:02Z",
       "featured": false,
       "version": "v1.2.0",
       "prerelease": false,
@@ -491,8 +491,8 @@
       },
       "stars": 1,
       "contribution": {
-        "commits": 47,
-        "total": 47,
+        "commits": 49,
+        "total": 49,
         "rank": 1,
         "contributors": 1
       },
@@ -615,8 +615,8 @@
       ],
       "service": {
         "up": true,
-        "uncertain": true,
-        "lastSeenUp": "2026-12-26",
+        "uncertain": false,
+        "lastSeenUp": "2026-12-28",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -736,7 +736,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 826,
+        "downloads": 851,
         "followers": 2,
         "license": "MIT"
       },
@@ -759,7 +759,7 @@
       "status": "wip",
       "started": "2026-12-10T23:10:03Z",
       "ended": "",
-      "updated": "2026-12-23T22:30:57Z",
+      "updated": "2026-12-28T00:21:31Z",
       "featured": false,
       "version": "v0.3.0",
       "prerelease": true,
@@ -885,8 +885,8 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 467,
-        "followers": 5,
+        "downloads": 521,
+        "followers": 7,
         "license": "MIT"
       },
       "org": "L-Antre-des-Loutres",
@@ -1444,8 +1444,8 @@
       ],
       "service": {
         "up": true,
-        "uncertain": true,
-        "lastSeenUp": "2026-12-26",
+        "uncertain": false,
+        "lastSeenUp": "2026-12-28",
         "urls": {
           "https://antredesloutres.fr": true
         }
