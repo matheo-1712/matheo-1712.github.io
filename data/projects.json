@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T14:29:27.591Z",
+  "generated": "2026-12-29T13:39:50.564Z",
   "count": 24,
   "projects": [
     {
@@ -86,7 +86,7 @@
       "modrinth": {
         "slug": "cobblemon-league-screen",
         "url": "https://modrinth.com/project/cobblemon-league-screen",
-        "downloads": 81,
+        "downloads": 99,
         "followers": 1,
         "license": "MIT"
       },
@@ -332,7 +332,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12652,
+        "downloads": 12697,
         "followers": 22,
         "license": "MIT"
       },
@@ -458,7 +458,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 7148,
+        "downloads": 7222,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -616,7 +616,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-28",
+        "lastSeenUp": "2026-12-29",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -736,7 +736,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 851,
+        "downloads": 863,
         "followers": 2,
         "license": "MIT"
       },
@@ -759,9 +759,9 @@
       "status": "wip",
       "started": "2026-12-10T23:10:03Z",
       "ended": "",
-      "updated": "2026-12-28T00:21:31Z",
+      "updated": "2026-12-28T19:06:02Z",
       "featured": false,
-      "version": "v0.3.0",
+      "version": "v0.4.0",
       "prerelease": true,
       "image": "https://cdn.modrinth.com/data/rsr566i9/e4e7be43c1f77d71ae11b1a137d66cc04f72369d_96.webp",
       "links": {
@@ -771,8 +771,8 @@
       },
       "stars": 1,
       "contribution": {
-        "commits": 62,
-        "total": 62,
+        "commits": 70,
+        "total": 70,
         "rank": 1,
         "contributors": 1
       },
@@ -880,12 +880,36 @@
           "description": "The Solstice form of Carracosta.",
           "featured": false,
           "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/2790427709057fa3f518ff00311c1cd6f1f18e1f_350.webp",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/2790427709057fa3f518ff00311c1cd6f1f18e1f.png",
+          "title": "Solstice Slakoth",
+          "description": "The Solstice form of Slakoth.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/356d0251df30372fa53874c0e20845bd734ae17d_350.webp",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/356d0251df30372fa53874c0e20845bd734ae17d.png",
+          "title": "Solstice Vigoroth",
+          "description": "The Solstice form of Vigoroth.",
+          "featured": false,
+          "source": "modrinth"
+        },
+        {
+          "url": "https://cdn.modrinth.com/data/rsr566i9/images/18e37eecfd16f146d3e2da2b20e947527328b278.png",
+          "full": "https://cdn.modrinth.com/data/rsr566i9/images/18e37eecfd16f146d3e2da2b20e947527328b278.png",
+          "title": "Solstice Slaking",
+          "description": "The Solstice form of Slaking.",
+          "featured": false,
+          "source": "modrinth"
         }
       ],
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 521,
+        "downloads": 611,
         "followers": 7,
         "license": "MIT"
       },
@@ -1445,7 +1469,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-28",
+        "lastSeenUp": "2026-12-29",
         "urls": {
           "https://antredesloutres.fr": true
         }
