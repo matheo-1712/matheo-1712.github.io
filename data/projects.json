@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:56:02.801Z",
+  "generated": "2026-12-31T13:13:55.778Z",
   "count": 24,
   "projects": [
     {
@@ -42,7 +42,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-30",
+        "lastSeenUp": "2026-12-31",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -132,7 +132,7 @@
       "modrinth": {
         "slug": "cobblemon-league-screen",
         "url": "https://modrinth.com/project/cobblemon-league-screen",
-        "downloads": 108,
+        "downloads": 122,
         "followers": 1,
         "license": "MIT"
       },
@@ -378,7 +378,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12734,
+        "downloads": 12761,
         "followers": 22,
         "license": "MIT"
       },
@@ -504,7 +504,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 7331,
+        "downloads": 7447,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -558,12 +558,13 @@
       "body": "[-orange.svg)](https://www.rust-lang.org)\n\nOAPI is the asynchronous Rust API (Axum + Tokio) behind the *Antre des Loutres* community.\nIt generates Discord and Minecraft profile cards, monitors the community infrastructure,\nhandles Discord authentication and exposes community data stored in PocketBase.\n\n## Features\n\n| Area | Description |\n|:--- |:--- |\n| **Profile cards** | PNG summary cards for Discord and Minecraft profiles (messages, voice time, playtime, distance, blocks). Generation is skipped when the SHA-256 hash of the profile state is unchanged. |\n| **Monitoring** | Parallel health checks of HTTP(S) services and Minecraft servers (Server List Ping), with a web dashboard. |\n| **Authentication** | Discord OAuth2 login, stateless JWT session cookie, roles (`Admin`, `LoutreInvesti`, …), service API key for trusted servers and read-only `rom_` tokens for games. |\n| **Friends** | Friendship system between Discord accounts. |\n| **Badges** | Automatic badge attribution from Discord and Minecraft statistics, rules defined in `badges.yaml`. |\n| **Discord activity** | JSON endpoints for Discord activity statistics, with request limits. |\n| **Investor statistics** | PocketBase record counts, restricted to `LoutreInvesti` and `Admin` accounts. Returns `503` rather than partial data when the database fails. |\n| **Daily tasks** | Background scheduler: account purge, badge refresh, then Minecraft head and skin refresh from Mojang. |\n| **API documentation** | OpenAPI 3 specification generated with `utoipa`, served through Swagger UI. |\n\n## Architecture\n\nOAPI uses a layered architecture. Each layer only depends on the layers below it.\n\n| Layer | Directory | Responsibility |\n|:--- |:--- |:--- |\n| Routes | `src/routes/` | Router assembly and middleware (authentication, CORS, rate limiting). |\n| Handlers | `src/handlers/` | HTTP entry points: parameter extraction, status codes. |\n| Actions | `src/actions/` | Use-case orchestration and external data fetching. |\n| Services | `src/services/` | Business logic: image rendering, badges, scheduler, Mojang skins. |\n| Models | `src/models/` | Typed DTOs and OpenAPI schemas. |\n| Utils | `src/utils/` | PocketBase client, formatters, paths and constants. |\n\nStatic web pages are in `public/`, front-end tests in `tests/`, deployment files in `deploy/`.\nSee [docs/architecture.md](docs/architecture.md) for details.\n\n**External dependencies:** PocketBase (data storage), the Discord API (OAuth2, profiles) and the\nMojang API (Minecraft skins).\n\n## Prerequisites\n\n- [Rust](https://www.rust-lang.org/tools/install) stable, 1.85 or later (edition 2024)\n- [Node.js](https://nodejs.org) 18 or later, to run the front-end tests\n- A reachable PocketBase instance and its administrator credentials\n- A Discord application (client ID, client secret, redirect URL)\n- Docker and Docker Compose, for production deployment only\n\n### Environment variables\n\nDefined in `.env`, see [.env.example](.env.example). Never commit `.env`.\n\n| Variable | Required | Description |\n|:--- |:---: |:--- |\n| `OAPI_ENV` | Yes | `development` or `production`. |\n| `PB_URL` | Yes | PocketBase URL. |\n| `PB_EMAIL` | Yes | PocketBase administrator email. |\n| `PB_PASSWORD` | Yes | PocketBase administrator password. |\n| `DISCORD_CLIENT_ID` | Yes | Discord application client ID. |\n| `DISCORD_CLIENT_SECRET` | Yes | Discord application client secret. |\n| `DISCORD_REDIRECT_URL` | Yes | OAuth2 callback, ending with `/api/auth/callback`. Must be HTTPS in production. |\n| `JWT_SECRET` | Yes | Random secret of at least 32 bytes (`openssl rand -hex 32`). Startup fails if it is missing or too short. |\n| `OAPI_SERVICE_API_KEY` | No | Key for trusted server-to-server calls, with administrator rights. Never expose it to browser code. |\n| `RUST_LOG` | No | Log filter, for example `info,OAPI=debug,tower_http=debug`. |\n| `POCKETBASE_NETWORK` | No | Docker network shared with PocketBase (Compose only). Default: `pocketbase_network`. |\n\n## Testing and quality\n\nThe project follows a zero-warnings policy. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml))\nruns formatting, Clippy, tests, release build and a Semgrep scan on every push to `master` and\n`feat/*`, and on every pull request to `master`.\n\nRun the same checks locally before pushing:\n\n```bash\ncargo fmt --all -- --check\n```\n\n```bash\ncargo clippy --all-targets --all-features -- -D warnings\n```\n\n```bash\ncargo test --all-features\n```\n\n```bash\nnode --test tests/*.test.cjs\n```\n\n## Documentation\n\nDocumentation is written in French. English versions are available for some pages.\n\n| Topic | French | English |\n|:--- |:--- |:--- |\n| Architecture | [architecture.md](docs/architecture.md) | [EN](docs/en/architecture.md) |\n| Configuration | [configuration.md](docs/configuration.md) | [EN](docs/en/configuration.md) |\n| Authentication | [AUTH.md](docs/AUTH.md) | [EN](docs/en/AUTH.md) |\n| PocketBase integration | [pocketbase.md](docs/pocketbase.md) | [EN](docs/en/pocketbase.md) |\n| Image generation | [generation_images.md](docs/generation_images.md) | [EN](docs/en/generation_images.md) |\n| Monitoring | [monitoring.md](docs/monitoring.md) | [EN](docs/en/monitoring.md) |\n| Web interfaces | [interfaces.md](docs/interfaces.md) | — |\n| Badges | [badges.md](docs/badges.md) | — |\n| Friends API | [friends.md](docs/friends.md) | — |\n| Discord activity | [discord_statistics.md](docs/discord_statistics.md) | — |\n| ROM linking (`rom_` tokens) | [rom_auth.md](docs/rom_auth.md), [rom_contract.md](docs/rom_contract.md) | — |\n| Astro site integration | [astro.md](docs/astro.md) | — |\n| Daily tasks | [daily_tasks.md](docs/daily_tasks.md) | — |\n| Production deployment | [production.md](docs/production.md) | — |",
       "type": "API REST",
       "stack": [
-        "Rust"
+        "Rust",
+        "JavaScript"
       ],
       "status": "prod",
       "started": "2026-05-19T23:06:56Z",
       "ended": "",
-      "updated": "2026-12-30T12:55:03Z",
+      "updated": "2026-12-30T16:43:44Z",
       "featured": false,
       "version": "v1.2.1",
       "prerelease": false,
@@ -736,7 +737,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 870,
+        "downloads": 894,
         "followers": 2,
         "license": "MIT"
       },
@@ -909,7 +910,7 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 664,
+        "downloads": 710,
         "followers": 7,
         "license": "MIT"
       },
@@ -1469,7 +1470,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-30",
+        "lastSeenUp": "2026-12-31",
         "urls": {
           "https://antredesloutres.fr": true
         }
