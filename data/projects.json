@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-31T13:13:55.778Z",
+  "generated": "2027-01-01T13:45:28.747Z",
   "count": 24,
   "projects": [
+    {
+      "key": "l-antre-des-loutres/arisoutre",
+      "slug": "arisoutre",
+      "title": "Arisoutre",
+      "summary": "Bot principale de l'Antre des Loutres, responsable de l'administration et la gestion de nos membres.",
+      "body": "<div align=\"center\">\n\n![Logo](/src/app/assets/images/arisoutre-logo.png)\n\n### Bot Discord de modération pour L'Antre des Loutres\n\n[Fonctionnalités](#-fonctionnalités) •\n[Installation](#-installation-rapide) •\n[Documentation](#-documentation) •\n[Configuration](#%EF%B8%8F-configuration) •\n[Contribution](#-contribution)\n\n---\n\n### Un bot Discord moderne et puissant pour la modération et la gestion de communauté\n\n</div>\n\n---\n\n## À propos\n\n**Arisoutre** est un bot Discord de modération développé en TypeScript pour le serveur \"L'Antre des Loutres\". Il offre un système de protection avancé (OtterGuard), une intégration API complète (OtterlyAPI), et une architecture modulaire extensible.\n\n### Points forts\n\n- **Système de protection multi-couches** avec OtterGuard\n- **Architecture modulaire** séparant framework et logique métier\n- **Intégration API** pour la persistance des données\n- **Embeds personnalisables** et messages de bienvenue\n- **Performances optimisées** avec système de cache\n- **Logs avancés** avec support Discord webhooks\n- **Tâches planifiées** avec node-cron\n- **Configuration flexible** via variables d'environnement\n\n---\n\n## Fonctionnalités (hérité d'Otterbots)\n\n### OtterGuard - Système de protection\n\n- **Protection contre les liens**: Filtre les liens non autorisés avec liste blanche configurable\n- **Protection anti-scam**: Détecte et bloque les tentatives de phishing\n- **Protection anti-spam**: Limite les messages répétitifs et le flood\n- **Logs automatiques**: Enregistre toutes les actions dans le canal de modération\n\n### Commandes slash\n\n| Commande | Description | Permissions |\n|----------|-------------|-------------|\n| `/analyze` | Analyse le score de fiabilité d'un membre | Admin |\n| `/clear` | Supprime des messages en masse (1-100) | Admin |\n| `/git-repo` | Affiche les informations du repository | Tous |\n| `/retrospective` | Affiche ta rétrospective 2026 | Tous |\n\n### Événements automatiques\n\n- **Bienvenue**: Message personnalisé pour les nouveaux membres\n- **Au revoir**: Notification lors du départ d'un membre\n- **Logs de messages**: Suivi des suppressions et modifications\n- **Statistiques vocales**: Suivi de l'activité dans les salons vocaux\n- **Comptage de messages**: Système de statistiques et de classement\n\n### API Otterly\n\n- Client HTTP intégré pour communication avec API externe\n- Cache local des routes pour performances optimales\n- Support GET, POST, PUT avec gestion d'erreurs\n- Types TypeScript pour sécurité du code\n\n### Système de logs\n\n- **Console**: Logs colorés avec pino-pretty\n- **Discord**: Webhooks pour logs critiques\n- **Niveaux**: debug, info, success, warn, error\n- **Configuration**: Activation sélective par niveau\n\n---\n\n## Installation rapide\n\n### Prérequis\n\n- Node.js 18+ et npm 8+\n- Un bot Discord créé sur le [Developer Portal](https://discord.com/developers/applications)\n- Un serveur Discord avec permissions administrateur\n\n### Installation\n\n```bash\ngit clone https://github.com/L-Antre-des-Loutres/Otterbots.git\ncd Otterbots\n\nnpm install\n\ncp.env.example.env\n\nnpm run dev\n```\n\n## Documentation\n\n### Guides principaux\n\n| Document | Description |\n|----------|-------------|\n| [ ARCHITECTURE.md](../../Antigravity/Arisoutre/docs/ARCHITECTURE.md) | Architecture du projet et structure des modules |\n| [ INSTALLATION.md](../../Antigravity/Arisoutre/docs/INSTALLATION.md) | Guide d'installation pas à pas |\n| [ CONFIGURATION.md](../../Antigravity/Arisoutre/docs/CONFIGURATION.md) | Configuration détaillée et variables d'environnement |\n| [ COMMANDS.md](../../Antigravity/Arisoutre/docs/COMMANDS.md) | Documentation des commandes et création de nouvelles commandes |\n| [ EVENTS.md](../../Antigravity/Arisoutre/docs/EVENTS.md) | Événements Discord et création d'événements personnalisés |\n| [ API.md](../../Antigravity/Arisoutre/docs/API.md) | Utilisation du module OtterlyAPI |\n| [‍ DEVELOPMENT.md](../../Antigravity/Arisoutre/docs/DEVELOPMENT.md) | Guide de développement et bonnes pratiques |\n\n---\n\n## Configuration\n\n### Structure du projet\n\n```\nArisoutre/\n src/\n app/ # Logique métier\n commands/ # Commandes personnalisées\n config/ # Configuration\n embeds/ # Templates d'embeds\n events/ # Événements\n utils/ # Utilitaires\n\n otterbots/ # Framework réutilisable\n handlers/ # Gestionnaires\n utils/ # Utilitaires framework\n otterguard/ # Système de protection\n otterlyapi/ # Client API\n ottercache/ # Système de cache\n...\n\n docs/ # Documentation\n config/ # Configuration externe\n build/ # Fichiers compilés\n```\n\n## Développement\n\n### Scripts disponibles\n\n```bash\nnpm run dev # Développement (lint + build + start)\nnpm run build # Compilation TypeScript\nnpm run lint # Vérification ESLint\nnpm start # Lancer le bot compilé\n```\n\n### Créer une commande\n\n```typescript\n// src/app/commands/maCommande.ts\nimport { SlashCommandBuilder, ChatInputCommandInteraction } from \"discord.js\";\n\nexport default {\n data: new SlashCommandBuilder()\n.setName(\"macommande\")\n.setDescription(\"Ma nouvelle commande\"),\n\n async execute(interaction: ChatInputCommandInteraction): Promise<void> {\n await interaction.reply(\"Hello World!\");\n }\n};\n```\n\n### Créer un événement\n\n```typescript\n// src/app/events/MonEvenement.ts\nimport { Events, Message } from \"discord.js\";\n\nexport default {\n name: Events.MessageCreate,\n once: false,\n async execute(message: Message) {\n console.log(`Message de ${message.author.tag}`);\n }\n};\n```\n\n **Guide complet**: [docs/DEVELOPMENT.md](../../Antigravity/Arisoutre/docs/DEVELOPMENT.md)\n\n---\n\n## Architecture\n\nArisoutre utilise une architecture en couches:\n\n```mermaid\ngraph TD\n A[Application Layer] --> B[Otterbots Framework]\n B --> C[Discord.js]\n C --> D[Discord API]\n\n A --> E[Commands]\n A --> F[Events]\n A --> G[Config]\n\n B --> H[OtterGuard]\n B --> I[OtterlyAPI]\n B --> J[OtterCache]\n B --> K[OtterLogs]\n```\n\n- **Application Layer**: Logique métier spécifique au serveur\n- **Otterbots Framework**: Framework réutilisable pour bots Discord\n- **Modules**: OtterGuard, OtterlyAPI, OtterCache, OtterLogs\n\n **Détails**: [docs/ARCHITECTURE.md](../../Antigravity/Arisoutre/docs/ARCHITECTURE.md)\n\n---\n\n## Contribution\n\nLes contributions sont les bienvenues! Voici comment contribuer:\n\n1. **Fork** le projet\n2. Créez votre branche (`git checkout -b feature/AmazingFeature`)\n3. Committez vos changements (`git commit -m 'feat: add amazing feature'`)\n4. Pushez vers la branche (`git push origin feature/AmazingFeature`)\n5. Ouvrez une **Pull Request**\n\n---\n\n## License\n\nCe projet est sous licence MIT. Voir le fichier [LICENSE](../../Antigravity/Arisoutre/LICENSE) pour plus de détails.\n\n---\n\n## Auteurs\n\n- **Antre des Loutres** - [GitHub](https://github.com/L-Antre-des-Loutres)\n\n---\n\n## Modules utilisés\n\n- [Discord.js](https://discord.js.org/) - Framework Discord pour Node.js\n- [TypeScript](https://www.typescriptlang.org/) - Langage de programmation\n- [Pino](https://getpino.io/) - Système de logs\n- [Axios](https://axios-http.com/) - Client HTTP\n- [node-cron](https://github.com/node-cron/node-cron) - Planificateur de tâches\n\n---\n\n## Support\n\n- [Documentation complète](docs/)\n- [Signaler un bug](https://github.com/L-Antre-des-Loutres/Arisoutre/issues)\n- [Proposer une fonctionnalité](https://github.com/L-Antre-des-Loutres/Arisoutre/issues)\n\n---\n\n<div align=\"center\">\n\n**Fait avec par L'Antre des Loutres**\n\n N'oubliez pas de mettre une étoile si ce projet vous plaît!\n\n</div>",
+      "type": "Bot Discord",
+      "stack": [
+        "TypeScript"
+      ],
+      "status": "prod",
+      "started": "2024-02-10T15:55:48Z",
+      "ended": "",
+      "updated": "2026-12-31T14:36:43Z",
+      "featured": false,
+      "version": "v3.1.3",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/L-Antre-des-Loutres/Arisoutre",
+        "demo": "https://discord.gg/k4ZBFVdntp"
+      },
+      "stars": 2,
+      "contribution": {
+        "commits": 130,
+        "total": 130,
+        "rank": 1,
+        "contributors": 1
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": "L-Antre-des-Loutres",
+      "hidden": false,
+      "sources": [
+        "github"
+      ],
+      "aliases": [
+        {
+          "key": "matheo-1712/arisoutrev2",
+          "title": "ArisoutreV2",
+          "repo": "https://github.com/matheo-1712/ArisoutreV2",
+          "status": "archived",
+          "relation": "predecessor"
+        }
+      ]
+    },
     {
       "key": "l-antre-des-loutres/astroloutre",
       "slug": "astroloutre",
@@ -42,7 +88,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-31",
+        "lastSeenUp": "2027-01-01",
         "urls": {
           "https://antredesloutres.fr": true
         }
@@ -132,7 +178,7 @@
       "modrinth": {
         "slug": "cobblemon-league-screen",
         "url": "https://modrinth.com/project/cobblemon-league-screen",
-        "downloads": 122,
+        "downloads": 139,
         "followers": 1,
         "license": "MIT"
       },
@@ -378,7 +424,7 @@
       "modrinth": {
         "slug": "cobblemon-rlm",
         "url": "https://modrinth.com/project/cobblemon-rlm",
-        "downloads": 12761,
+        "downloads": 12796,
         "followers": 22,
         "license": "MIT"
       },
@@ -504,7 +550,7 @@
       "modrinth": {
         "slug": "cobblemon-trainers-rerebleue",
         "url": "https://modrinth.com/project/cobblemon-trainers-rerebleue",
-        "downloads": 7447,
+        "downloads": 7504,
         "followers": 19,
         "license": "CC0-1.0"
       },
@@ -551,6 +597,42 @@
       ]
     },
     {
+      "key": "l-antre-des-loutres/mateloutre",
+      "slug": "mateloutre",
+      "title": "Mateloutre",
+      "summary": "Mateloutre mais qui marche",
+      "body": "",
+      "type": "Bot Discord",
+      "stack": [
+        "TypeScript"
+      ],
+      "status": "prod",
+      "started": "2026-01-17T12:47:20Z",
+      "ended": "",
+      "updated": "2026-12-31T15:27:56Z",
+      "featured": false,
+      "version": "v1.3.1",
+      "prerelease": false,
+      "image": null,
+      "links": {
+        "repo": "https://github.com/L-Antre-des-Loutres/Mateloutre"
+      },
+      "stars": 1,
+      "contribution": {
+        "commits": 81,
+        "total": 94,
+        "rank": 1,
+        "contributors": 2
+      },
+      "gallery": [],
+      "modrinth": null,
+      "org": "L-Antre-des-Loutres",
+      "hidden": false,
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "key": "matheo-1712/oapi",
       "slug": "oapi",
       "title": "OAPI",
@@ -564,7 +646,7 @@
       "status": "prod",
       "started": "2026-05-19T23:06:56Z",
       "ended": "",
-      "updated": "2026-12-30T16:43:44Z",
+      "updated": "2026-12-31T14:19:03Z",
       "featured": false,
       "version": "v1.2.1",
       "prerelease": false,
@@ -574,50 +656,14 @@
       },
       "stars": 1,
       "contribution": {
-        "commits": 171,
-        "total": 171,
+        "commits": 177,
+        "total": 177,
         "rank": 1,
         "contributors": 1
       },
       "gallery": [],
       "modrinth": null,
       "org": null,
-      "hidden": false,
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "key": "l-antre-des-loutres/mateloutre",
-      "slug": "mateloutre",
-      "title": "Mateloutre",
-      "summary": "Mateloutre mais qui marche",
-      "body": "",
-      "type": "Bot Discord",
-      "stack": [
-        "TypeScript"
-      ],
-      "status": "prod",
-      "started": "2026-01-17T12:47:20Z",
-      "ended": "",
-      "updated": "2026-11-20T22:38:13Z",
-      "featured": false,
-      "version": "v1.3.1",
-      "prerelease": false,
-      "image": null,
-      "links": {
-        "repo": "https://github.com/L-Antre-des-Loutres/Mateloutre"
-      },
-      "stars": 1,
-      "contribution": {
-        "commits": 77,
-        "total": 90,
-        "rank": 1,
-        "contributors": 2
-      },
-      "gallery": [],
-      "modrinth": null,
-      "org": "L-Antre-des-Loutres",
       "hidden": false,
       "sources": [
         "github"
@@ -661,52 +707,6 @@
       ]
     },
     {
-      "key": "l-antre-des-loutres/arisoutre",
-      "slug": "arisoutre",
-      "title": "Arisoutre",
-      "summary": "Bot principale de l'Antre des Loutres, responsable de l'administration et la gestion de nos membres.",
-      "body": "<div align=\"center\">\n\n![Logo](/src/app/assets/images/arisoutre-logo.png)\n\n### Bot Discord de modération pour L'Antre des Loutres\n\n[Fonctionnalités](#-fonctionnalités) •\n[Installation](#-installation-rapide) •\n[Documentation](#-documentation) •\n[Configuration](#%EF%B8%8F-configuration) •\n[Contribution](#-contribution)\n\n---\n\n### Un bot Discord moderne et puissant pour la modération et la gestion de communauté\n\n</div>\n\n---\n\n## À propos\n\n**Arisoutre** est un bot Discord de modération développé en TypeScript pour le serveur \"L'Antre des Loutres\". Il offre un système de protection avancé (OtterGuard), une intégration API complète (OtterlyAPI), et une architecture modulaire extensible.\n\n### Points forts\n\n- **Système de protection multi-couches** avec OtterGuard\n- **Architecture modulaire** séparant framework et logique métier\n- **Intégration API** pour la persistance des données\n- **Embeds personnalisables** et messages de bienvenue\n- **Performances optimisées** avec système de cache\n- **Logs avancés** avec support Discord webhooks\n- **Tâches planifiées** avec node-cron\n- **Configuration flexible** via variables d'environnement\n\n---\n\n## Fonctionnalités (hérité d'Otterbots)\n\n### OtterGuard - Système de protection\n\n- **Protection contre les liens**: Filtre les liens non autorisés avec liste blanche configurable\n- **Protection anti-scam**: Détecte et bloque les tentatives de phishing\n- **Protection anti-spam**: Limite les messages répétitifs et le flood\n- **Logs automatiques**: Enregistre toutes les actions dans le canal de modération\n\n### Commandes slash\n\n| Commande | Description | Permissions |\n|----------|-------------|-------------|\n| `/analyze` | Analyse le score de fiabilité d'un membre | Admin |\n| `/clear` | Supprime des messages en masse (1-100) | Admin |\n| `/git-repo` | Affiche les informations du repository | Tous |\n\n### Événements automatiques\n\n- **Bienvenue**: Message personnalisé pour les nouveaux membres\n- **Au revoir**: Notification lors du départ d'un membre\n- **Logs de messages**: Suivi des suppressions et modifications\n- **Statistiques vocales**: Suivi de l'activité dans les salons vocaux\n- **Comptage de messages**: Système de statistiques et de classement\n\n### API Otterly\n\n- Client HTTP intégré pour communication avec API externe\n- Cache local des routes pour performances optimales\n- Support GET, POST, PUT avec gestion d'erreurs\n- Types TypeScript pour sécurité du code\n\n### Système de logs\n\n- **Console**: Logs colorés avec pino-pretty\n- **Discord**: Webhooks pour logs critiques\n- **Niveaux**: debug, info, success, warn, error\n- **Configuration**: Activation sélective par niveau\n\n---\n\n## Installation rapide\n\n### Prérequis\n\n- Node.js 18+ et npm 8+\n- Un bot Discord créé sur le [Developer Portal](https://discord.com/developers/applications)\n- Un serveur Discord avec permissions administrateur\n\n### Installation\n\n```bash\ngit clone https://github.com/L-Antre-des-Loutres/Otterbots.git\ncd Otterbots\n\nnpm install\n\ncp.env.example.env\n\nnpm run dev\n```\n\n## Documentation\n\n### Guides principaux\n\n| Document | Description |\n|----------|-------------|\n| [ ARCHITECTURE.md](../../Antigravity/Arisoutre/docs/ARCHITECTURE.md) | Architecture du projet et structure des modules |\n| [ INSTALLATION.md](../../Antigravity/Arisoutre/docs/INSTALLATION.md) | Guide d'installation pas à pas |\n| [ CONFIGURATION.md](../../Antigravity/Arisoutre/docs/CONFIGURATION.md) | Configuration détaillée et variables d'environnement |\n| [ COMMANDS.md](../../Antigravity/Arisoutre/docs/COMMANDS.md) | Documentation des commandes et création de nouvelles commandes |\n| [ EVENTS.md](../../Antigravity/Arisoutre/docs/EVENTS.md) | Événements Discord et création d'événements personnalisés |\n| [ API.md](../../Antigravity/Arisoutre/docs/API.md) | Utilisation du module OtterlyAPI |\n| [‍ DEVELOPMENT.md](../../Antigravity/Arisoutre/docs/DEVELOPMENT.md) | Guide de développement et bonnes pratiques |\n\n---\n\n## Configuration\n\n### Structure du projet\n\n```\nArisoutre/\n src/\n app/ # Logique métier\n commands/ # Commandes personnalisées\n config/ # Configuration\n embeds/ # Templates d'embeds\n events/ # Événements\n utils/ # Utilitaires\n\n otterbots/ # Framework réutilisable\n handlers/ # Gestionnaires\n utils/ # Utilitaires framework\n otterguard/ # Système de protection\n otterlyapi/ # Client API\n ottercache/ # Système de cache\n...\n\n docs/ # Documentation\n config/ # Configuration externe\n build/ # Fichiers compilés\n```\n\n## Développement\n\n### Scripts disponibles\n\n```bash\nnpm run dev # Développement (lint + build + start)\nnpm run build # Compilation TypeScript\nnpm run lint # Vérification ESLint\nnpm start # Lancer le bot compilé\n```\n\n### Créer une commande\n\n```typescript\n// src/app/commands/maCommande.ts\nimport { SlashCommandBuilder, ChatInputCommandInteraction } from \"discord.js\";\n\nexport default {\n data: new SlashCommandBuilder()\n.setName(\"macommande\")\n.setDescription(\"Ma nouvelle commande\"),\n\n async execute(interaction: ChatInputCommandInteraction): Promise<void> {\n await interaction.reply(\"Hello World!\");\n }\n};\n```\n\n### Créer un événement\n\n```typescript\n// src/app/events/MonEvenement.ts\nimport { Events, Message } from \"discord.js\";\n\nexport default {\n name: Events.MessageCreate,\n once: false,\n async execute(message: Message) {\n console.log(`Message de ${message.author.tag}`);\n }\n};\n```\n\n **Guide complet**: [docs/DEVELOPMENT.md](../../Antigravity/Arisoutre/docs/DEVELOPMENT.md)\n\n---\n\n## Architecture\n\nArisoutre utilise une architecture en couches:\n\n```mermaid\ngraph TD\n A[Application Layer] --> B[Otterbots Framework]\n B --> C[Discord.js]\n C --> D[Discord API]\n\n A --> E[Commands]\n A --> F[Events]\n A --> G[Config]\n\n B --> H[OtterGuard]\n B --> I[OtterlyAPI]\n B --> J[OtterCache]\n B --> K[OtterLogs]\n```\n\n- **Application Layer**: Logique métier spécifique au serveur\n- **Otterbots Framework**: Framework réutilisable pour bots Discord\n- **Modules**: OtterGuard, OtterlyAPI, OtterCache, OtterLogs\n\n **Détails**: [docs/ARCHITECTURE.md](../../Antigravity/Arisoutre/docs/ARCHITECTURE.md)\n\n---\n\n## Contribution\n\nLes contributions sont les bienvenues! Voici comment contribuer:\n\n1. **Fork** le projet\n2. Créez votre branche (`git checkout -b feature/AmazingFeature`)\n3. Committez vos changements (`git commit -m 'feat: add amazing feature'`)\n4. Pushez vers la branche (`git push origin feature/AmazingFeature`)\n5. Ouvrez une **Pull Request**\n\n---\n\n## License\n\nCe projet est sous licence MIT. Voir le fichier [LICENSE](../../Antigravity/Arisoutre/LICENSE) pour plus de détails.\n\n---\n\n## Auteurs\n\n- **Antre des Loutres** - [GitHub](https://github.com/L-Antre-des-Loutres)\n\n---\n\n## Modules utilisés\n\n- [Discord.js](https://discord.js.org/) - Framework Discord pour Node.js\n- [TypeScript](https://www.typescriptlang.org/) - Langage de programmation\n- [Pino](https://getpino.io/) - Système de logs\n- [Axios](https://axios-http.com/) - Client HTTP\n- [node-cron](https://github.com/node-cron/node-cron) - Planificateur de tâches\n\n---\n\n## Support\n\n- [Documentation complète](docs/)\n- [Signaler un bug](https://github.com/L-Antre-des-Loutres/Arisoutre/issues)\n- [Proposer une fonctionnalité](https://github.com/L-Antre-des-Loutres/Arisoutre/issues)\n\n---\n\n<div align=\"center\">\n\n**Fait avec par L'Antre des Loutres**\n\n N'oubliez pas de mettre une étoile si ce projet vous plaît!\n\n</div>",
-      "type": "Bot Discord",
-      "stack": [
-        "TypeScript"
-      ],
-      "status": "prod",
-      "started": "2024-02-10T15:55:48Z",
-      "ended": "",
-      "updated": "2026-06-22T14:32:10Z",
-      "featured": false,
-      "version": "v3.1.3",
-      "prerelease": false,
-      "image": null,
-      "links": {
-        "repo": "https://github.com/L-Antre-des-Loutres/Arisoutre",
-        "demo": "https://discord.gg/k4ZBFVdntp"
-      },
-      "stars": 2,
-      "contribution": {
-        "commits": 128,
-        "total": 128,
-        "rank": 1,
-        "contributors": 1
-      },
-      "gallery": [],
-      "modrinth": null,
-      "org": "L-Antre-des-Loutres",
-      "hidden": false,
-      "sources": [
-        "github"
-      ],
-      "aliases": [
-        {
-          "key": "matheo-1712/arisoutrev2",
-          "title": "ArisoutreV2",
-          "repo": "https://github.com/matheo-1712/ArisoutreV2",
-          "status": "archived",
-          "relation": "predecessor"
-        }
-      ]
-    },
-    {
       "key": "matheo-1712/cobblemon-megatrainers",
       "slug": "cobblemon-megatrainers",
       "title": "Cobblemon Megatrainers",
@@ -737,7 +737,7 @@
       "modrinth": {
         "slug": "cobblemon-mega-trainers",
         "url": "https://modrinth.com/project/cobblemon-mega-trainers",
-        "downloads": 894,
+        "downloads": 903,
         "followers": 2,
         "license": "MIT"
       },
@@ -910,7 +910,7 @@
       "modrinth": {
         "slug": "cobblemon-solstice",
         "url": "https://modrinth.com/project/cobblemon-solstice",
-        "downloads": 710,
+        "downloads": 729,
         "followers": 7,
         "license": "MIT"
       },
@@ -1470,7 +1470,7 @@
       "service": {
         "up": true,
         "uncertain": false,
-        "lastSeenUp": "2026-12-31",
+        "lastSeenUp": "2027-01-01",
         "urls": {
           "https://antredesloutres.fr": true
         }
